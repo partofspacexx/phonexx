@@ -9175,16 +9175,22 @@ const NAMES = {
     "kakao": {
       "me": {
         "name": "안가훤",
-        "status": ""
+        "status": "",
+        "img": "images/anhoon_kk_me.jpg"
       },
       "pay": 231043,
-      "friendCount": 471,
+      "friendCount": 716,
       "friends": [
         {
           "name": "하진이",
           "favorite": true,
-          "status": ""
-        }
+          "status": "",
+          "img": "images/anhoon_kk_hj.jpg"
+        },
+        { "name": "김 PD님", "status": "", "color": "#3b82f6" },
+        { "name": "이 작가님", "status": "", "color": "#e5484d", "hidden": true },
+        { "name": "박 작가님", "status": "", "color": "#3fae5a", "hidden": true },
+        { "name": "윤 대리님", "status": "", "color": "#fff3a3" }
       ],
       "chats": [
         {
@@ -10546,6 +10552,7 @@ function kAv(name, extra){            // 카카오 프로필 사진: img 가 있
   const f = kk.friends.find(x => x.name === name) || (kk.me.name === name ? kk.me : null);
   const a = el('span','avatar kav ' + (extra || ''));
   if (f && f.img) a.style.backgroundImage = `url("${String(f.img).replace(/"/g,'%22')}")`;
+  else if (f && f.color) a.style.background = f.color;          // color: 단색 프로필 사진
   else a.innerHTML = KAV_SVG;
   return a;
 }
@@ -10566,7 +10573,7 @@ function loadKakao(cfg){
   kk.friendCount = Number.isFinite(k.friendCount) ? k.friendCount : NaN;
   kk.me = { name: (k.me && k.me.name) || userName, status: (k.me && k.me.status) || '', img: (k.me && k.me.img) || '' };
   kk.pay = Number.isFinite(k.pay) ? k.pay : 0;
-  kk.friends = (k.friends || []).map(f => ({ name: f.name, status: f.status || '', img: f.img || '', favorite: !!f.favorite, hidden: !!f.hidden }));
+  kk.friends = (k.friends || []).map(f => ({ name: f.name, status: f.status || '', img: f.img || '', color: f.color || '', favorite: !!f.favorite, hidden: !!f.hidden }));
   kk.chats = (k.chats || []).map(t => ({
     name: t.name, replies: t.replies || [], fallback: t.fallback, first: t.first, seq: t.seq, count: t.count || 0, firstReply: t.firstReply || null, showReaders: t.showReaders !== false,
     byPeople: !!t.byPeople, gated: !!t.gated, inviteAfter: t.inviteAfter || '', inviteMsgs: t.inviteMsgs || [],
