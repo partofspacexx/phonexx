@@ -539,7 +539,7 @@ svg{display:block}
 .mw-trk i{display:block;height:100%;width:0;background:#fff}
 .mw-times{display:flex;justify-content:space-between;font-size:10px;color:rgba(255,255,255,.55);font-variant-numeric:tabular-nums}
 .hgrid{position:absolute;left:30px;right:30px;top:275px;display:grid;grid-template-columns:repeat(4,60px);justify-content:space-between;row-gap:16px}
-.hi{display:flex;flex-direction:column;align-items:center;gap:6px}
+.hi{display:flex;flex-direction:column;align-items:center;gap:6px;position:relative}
 .hl{font-size:12px;color:#fff;white-space:nowrap;line-height:16px}
 .appic{overflow:hidden;flex-direction:column}
 .appic svg{width:60px;height:60px;display:block}
@@ -723,6 +723,133 @@ button.sw{cursor:pointer}
 .in-btn.no svg{transform:rotate(135deg)}
 
 @media (prefers-reduced-motion:reduce){.spinner{animation-duration:2.4s}.shake{animation:none}.typing i,.k-typing i{animation:none;opacity:.7}}
+/* ---- 접힘 구역 / 지도 저장 장소 ---- */
+.k-fold,.c-fold{display:flex;justify-content:space-between;cursor:pointer}
+.k-chev{font-size:16px;line-height:1}
+.mp-s .mp-ph{margin:14px 2px 4px;padding:0;background:none;font-size:16px;font-weight:700;color:#111}
+.mp-s .mp-pl{display:flex;align-items:center;gap:12px;margin:0;padding:11px 2px;border-radius:0;background:none;border-top:1px solid rgba(0,0,0,.08);font-size:17px;color:#111}
+.mp-s .mp-pl i{flex:none;width:30px;height:30px;border-radius:50%;background:#ff3b30;display:flex;align-items:center;justify-content:center}
+.mp-s .mp-pl i svg{position:static;width:16px;height:16px;fill:#fff}
+.mp-s .mp-pl em{margin-left:auto;font-style:normal;font-size:13px;color:#8a8a8e}
+/* ---- 인스타그램 ---- */
+#notif .ni.insta{background:linear-gradient(45deg,#fdc468,#f56040,#c13584,#5851db)}
+#genApp.ig{--acc:#0095f6;--gcard:#efefef}
+.ig-hd{display:flex;align-items:center;justify-content:space-between;padding:4px 16px 8px;flex:none;min-height:44px}
+.ig-logo{font-size:28px;font-weight:700;font-style:italic;letter-spacing:-.5px;font-family:'Snell Roundhand','Segoe Script','Brush Script MT',cursive,serif}
+.ig-hd h2{font-size:20px;font-weight:700}
+.ig-ic{display:flex;gap:18px}
+.ig-ic svg,.ig-svg{width:26px;height:26px;fill:none;stroke:#111;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ig-av{border-radius:50%;background:#dbdbdb center/cover no-repeat;display:flex;align-items:center;justify-content:center;color:#8e8e8e;font-weight:600;flex:none;overflow:hidden}
+.ig-av svg{width:60%;height:60%;fill:#fff;stroke:none}
+.ig-stories{display:flex;gap:14px;padding:6px 14px 12px;overflow-x:auto;flex:none;scrollbar-width:none;border-bottom:1px solid var(--gsep)}
+.ig-stories::-webkit-scrollbar{display:none}
+.ig-st{display:flex;flex-direction:column;align-items:center;gap:5px;width:68px;flex:none;background:none;border:0;font-family:inherit;color:#111;cursor:pointer;padding:0}
+.ig-ring{width:66px;height:66px;border-radius:50%;padding:3px;background:linear-gradient(45deg,#fdc468,#f56040,#c13584,#5851db);display:flex;position:relative}
+.ig-ring.seen{background:#c7c7c7}
+.ig-ring.me{background:none;padding:0}
+.ig-ring .ig-av{width:100%;height:100%;border:3px solid #fff;box-sizing:border-box}
+.ig-plus{position:absolute;right:-1px;bottom:-1px;width:20px;height:20px;border-radius:50%;background:#0095f6;border:2px solid #fff;color:#fff;font-size:15px;line-height:16px;text-align:center;font-weight:700}
+.ig-st span{font-size:12px;max-width:68px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ig-post{padding-bottom:10px}
+.ig-ph{display:flex;align-items:center;gap:10px;padding:10px 14px}
+.ig-ph b{font-size:14px;font-weight:600}
+.ig-img{width:100%;aspect-ratio:4/5;background:linear-gradient(135deg,#e3e3e6,#cfd0d6) center/cover no-repeat}
+.ig-act{display:flex;gap:16px;padding:10px 14px 4px}
+.ig-act svg{width:25px;height:25px;fill:none;stroke:#111;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ig-act .r{margin-left:auto}
+.ig-cap{padding:0 14px;font-size:14px;line-height:1.45}
+.ig-cap b{font-weight:600;margin-right:6px}
+.ig-lk{padding:2px 14px 4px;font-size:14px;font-weight:600}
+.ig-tabbar{display:flex;justify-content:space-around;align-items:center;height:52px;flex:none;border-top:1px solid var(--gsep);background:#fff}
+.ig-tb{position:relative;width:52px;height:44px;display:flex;align-items:center;justify-content:center;background:none;border:0;cursor:pointer;padding:0}
+.ig-tb svg{width:26px;height:26px;fill:none;stroke:#111;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ig-tb.on svg{stroke-width:2.6}
+.ig-tb .ig-av{width:26px;height:26px}
+.ig-tb.on .ig-av{outline:2px solid #111;outline-offset:1px}
+.ig-tb i{position:absolute;top:2px;right:6px;min-width:17px;height:17px;border-radius:9px;background:#ff3040;color:#fff;font-size:11px;font-style:normal;font-weight:600;display:flex;align-items:center;justify-content:center;padding:0 4px}
+.ig-tb i[hidden]{display:none}
+.ig-dm{display:flex;align-items:center;gap:12px;width:100%;padding:9px 16px;background:none;border:0;font-family:inherit;color:#111;text-align:left;cursor:pointer}
+.ig-dm .ig-av{width:56px;height:56px}
+.ig-dm .t{flex:1;min-width:0}
+.ig-dm .n{font-size:14px}
+.ig-dm .p{font-size:14px;color:#8e8e8e;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
+.ig-dm.un .n,.ig-dm.un .p{font-weight:700;color:#111}
+.ig-dm .dot{width:9px;height:9px;border-radius:50%;background:#0095f6;flex:none}
+.ig-sec{padding:12px 16px 4px;font-size:15px;font-weight:700}
+.ig-th{display:flex;flex-direction:column;flex:1;min-height:0}
+.ig-thh{display:flex;align-items:center;gap:10px;padding:2px 12px 8px;flex:none;border-bottom:1px solid var(--gsep)}
+.ig-thh .ig-av{width:32px;height:32px}
+.ig-thh b{font-size:15px;display:block;line-height:1.2}
+.ig-thh span.u{font-size:12px;color:#8e8e8e}
+.ig-back{background:none;border:0;font-size:30px;line-height:1;padding:0 6px 4px 0;cursor:pointer;font-family:inherit;color:#111}
+.ig-msgs{flex:1;min-height:0;overflow-y:auto;padding:12px 14px;display:flex;flex-direction:column;gap:4px;scrollbar-width:none}
+.ig-msgs::-webkit-scrollbar{display:none}
+.ig-b{max-width:74%;padding:9px 14px;border-radius:20px;font-size:15px;line-height:1.35;word-break:break-word;white-space:pre-wrap}
+.ig-b.them{align-self:flex-start;background:#efefef}
+.ig-b.me{align-self:flex-end;background:linear-gradient(135deg,#7a5cff,#3d8bff);color:#fff}
+.ig-tm{align-self:center;font-size:11px;color:#8e8e8e;margin:8px 0 4px}
+.ig-in{display:flex;gap:8px;padding:8px 12px 10px;flex:none}
+.ig-in input{flex:1;min-width:0;border:1px solid #dbdbdb;border-radius:22px;padding:10px 16px;font-size:15px;outline:0;font-family:inherit;color:#111;background:#fff}
+.ig-in button{border:0;background:none;color:#0095f6;font-weight:700;font-size:15px;font-family:inherit;cursor:pointer}
+.ig-sb{margin:2px 14px 10px;border-radius:12px;background:#efefef;color:#8e8e8e;font-size:15px;padding:10px 14px;display:flex;gap:8px;align-items:center;flex:none}
+.ig-sb svg{width:18px;height:18px;fill:none;stroke:#8e8e8e;stroke-width:2;stroke-linecap:round}
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.ig-tile{position:relative;aspect-ratio:1;background:linear-gradient(135deg,#e6e6ea,#cdced4) center/cover no-repeat;border:0;padding:0;cursor:pointer;display:block}
+.ig-tile.t2{background:linear-gradient(135deg,#d9dde4,#bfc4cf)}
+.ig-tile.t3{background:linear-gradient(135deg,#e8e2e0,#d2c8c6)}
+.ig-tile svg{position:absolute;top:6px;right:6px;width:18px;height:18px;fill:#fff;stroke:none;filter:drop-shadow(0 0 2px rgba(0,0,0,.4))}
+.ig-pf{padding:4px 16px 0}
+.ig-pf .top{display:flex;align-items:center;gap:22px}
+.ig-pf .ig-av{width:84px;height:84px;font-size:30px}
+.ig-stat{display:flex;flex:1;justify-content:space-around;text-align:center}
+.ig-stat b{display:block;font-size:17px;font-weight:700}
+.ig-stat span{font-size:13px}
+.ig-pf .nm{margin-top:10px;font-size:14px;font-weight:600}
+.ig-pf .bio{font-size:14px;margin-top:2px;white-space:pre-line}
+.ig-pf .btns{display:flex;gap:8px;margin:12px 0 14px}
+.ig-pf .btns span{flex:1;text-align:center;background:#efefef;border-radius:9px;padding:8px 0;font-size:14px;font-weight:600}
+.ig-ov{position:absolute;inset:0;z-index:20;display:flex;flex-direction:column;background:#fff}
+.ig-ov.st{background:#000;color:#fff}
+.ig-bars{display:flex;gap:4px;padding:10px 12px 6px;flex:none}
+.ig-bars i{flex:1;height:2.5px;border-radius:2px;background:rgba(255,255,255,.35);overflow:hidden;position:relative}
+.ig-bars i b{position:absolute;inset:0;background:#fff;transform-origin:left;animation:igbar 9s linear forwards}
+.ig-sth{display:flex;align-items:center;gap:10px;padding:4px 12px;flex:none}
+.ig-sth .ig-av{width:34px;height:34px}
+.ig-sth b{font-size:14px}
+.ig-stbody.rg{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.ig-rgbg{position:absolute;inset:-30px;background:center/cover;filter:blur(38px) brightness(.55) saturate(.8)}
+.ig-rgcard{position:relative;height:74%;aspect-ratio:9/16;max-width:72%;border-radius:18px;background:center/cover;box-shadow:0 8px 30px rgba(0,0,0,.35);overflow:hidden}
+.ig-rgtop{position:absolute;left:0;right:0;top:0;display:flex;align-items:center;gap:7px;padding:10px 12px;color:#fff;font-size:12.5px;font-weight:600;background:linear-gradient(rgba(0,0,0,.45),transparent)}
+.ig-rgtop .ig-av{width:22px;height:22px}
+.ig-rp{font-size:12px;color:rgba(255,255,255,.75);background:rgba(255,255,255,.16);border-radius:10px;padding:2px 8px}
+.ig-sth .x{margin-left:auto;background:none;border:0;color:#fff;font-size:26px;cursor:pointer;line-height:1;font-family:inherit}
+.ig-stbody{flex:1;background:linear-gradient(160deg,#2b2f3a,#12141a) center/cover no-repeat;margin:6px 0 0}
+.ig-ovh{display:flex;align-items:center;padding:4px 12px 8px;flex:none;border-bottom:1px solid var(--gsep)}
+.ig-ovh b{flex:1;text-align:center;font-size:16px;margin-right:30px}
+.ig-pvs{flex:1;overflow-y:auto}
+.ig-car{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.ig-car::-webkit-scrollbar{display:none}
+.ig-car div{flex:none;width:100%;aspect-ratio:1;scroll-snap-align:center;background:#f2f2f4 center/contain no-repeat}
+.ig-tile.full{background-size:contain!important;background-color:#f2f2f4}
+.ig-dots{display:flex;justify-content:center;align-items:center;gap:6px;padding:12px 0 2px}
+.ig-dots i{width:7px;height:7px;border-radius:50%;background:#dbdbdb;transition:all .15s}
+.ig-dots i.on{background:#4f5bd5;width:8px;height:8px}
+.ig-dots i.sm{width:5px;height:5px}
+.ig-pact{display:flex;align-items:center;gap:22px;padding:12px 16px 6px}
+.ig-pact span{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600}
+.ig-pact svg{width:28px;height:28px;fill:none;stroke:#111;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ig-pact .r{margin-left:auto}
+.ig-pact svg.on{fill:#ed4956;stroke:#ed4956}
+.ig-pt{padding:2px 16px;font-size:15px;line-height:1.45}
+.ig-pt b{font-weight:600}
+.ig-pd{padding:4px 16px 16px;font-size:13px;color:#737373}
+.ig-ov iframe{flex:1;border:0;width:100%;background:#fff}
+.ig-ov .lnk{padding:12px;text-align:center;font-size:14px;font-weight:600;color:#0095f6;flex:none}
+.hbadge{position:absolute;top:-7px;right:-6px;min-width:24px;height:24px;padding:0 6px;border-radius:12px;background:#ff3b30;color:#fff;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center;z-index:2}
+.hbadge[hidden]{display:none}
+.ig-sl{align-self:flex-end;font-size:12.5px;color:#737373;margin:8px 4px 2px}
+.ig-scard{align-self:flex-end;display:flex;align-items:center;gap:8px;font-size:12.5px;color:#737373;margin:0 4px 4px}
+.ig-scard i{width:6px;height:30px;border-radius:3px;background:#f0f0f3}
 </style>
 </head>
 
@@ -1113,6 +1240,7 @@ button.sw{cursor:pointer}
    wallpaper : 홈화면 배경 (CSS background 값. 색 '#000' 또는 이미지 "url(wall.jpg) center/cover")
    text      : 최적화 내용 (나중에 추가)
    여기에 없는 이름은 잠금화면에서 넘어가지 않습니다. */
+const OPEN_MD = (() => { const d = new Date(); return String(d.getMonth()+1).padStart(2,'0') + '/' + String(d.getDate()).padStart(2,'0'); })();   // 폰을 연 날짜 (인스타 게시물 날짜용 'MM/DD')
 const NAMES = {
   '테스트': {
     battery: 73, wallpaper: '#000', text: '',
@@ -7406,6 +7534,2174 @@ const NAMES = {
     }
   },
   // '서편화': { battery: 42, wallpaper: '#1a1a2e', text: '' },
+
+  /* 안가훤 (러브시그널3 PD) */ '안가훤': {
+    "battery": 58,
+    "wallpaper": "linear-gradient(180deg,#1c2540 0%,#3b3f6e 55%,#8a6fa3 100%)",
+    "text": "",
+    "speedDial": {
+      "1": "하진이"
+    },
+    "savedCount": 471,
+    "contacts": [
+      {
+        "name": "하진이",
+        "number": "",
+        "favorite": true,
+        "call": [
+          [
+            "형?",
+            "팝콘 샀어요?",
+            "추우니까 얼른 들어와요.",
+            "마지막 화는 같이 보려고 멈춰 뒀어요."
+          ],
+          [
+            "그새 보고 싶어졌어요?",
+            "저도 그래요.",
+            "응, 기다리고 있을게요."
+          ],
+          [
+            "내려가서 기다릴까요?",
+            "알았어요.",
+            "집에 있을 테니까 얼른 와요.",
+            "……",
+            "저도요."
+          ],
+          [
+            "내려가서 기다릴게요.",
+            "얼른 왔으면 좋겠다아."
+          ]
+        ]
+      },
+      {
+        "name": "엄마",
+        "number": "",
+        "favorite": true,
+        "call": [
+          [
+            "응, 가훤아.",
+            "설에는 본가 올 거지?",
+            "엄마 너희 아빠랑 방송 본다.",
+            "재밌더라, 아들 연애사.",
+            "끝까지 보게 끊자."
+          ],
+          null
+        ]
+      },
+      {
+        "name": "아버지",
+        "number": "",
+        "favorite": true
+      },
+      {
+        "name": "러브시그널3 PD님",
+        "number": "",
+        "favorite": true
+      },
+      {
+        "name": "막내 작가님",
+        "number": "",
+        "favorite": true,
+        "call": [
+          [
+            "PD님 무슨 일이세요.",
+            "연차 내고 목소리가 좋아지셨네요.",
+            "연애해서인가…….",
+            "복귀하면 기획안 내실 거죠?",
+            "기대하고 있을게요."
+          ],
+          null
+        ]
+      }
+    ],
+    "callLog": [],
+    "apps": {
+      "todos": [
+        "집 데이트"
+      ],
+      "music": {
+        "url": "https://youtu.be/y5oOvASGIlE?si=6c-VsisVs_5FwOmh",
+        "title": "",
+        "artist": "",
+        "color": "#c98fb5"
+      },
+      "searches": [
+        "스타치스",
+        "어바웃타임",
+        "레이지 선데이 모닝",
+        "러브시그널 신청",
+        "러브시그널3"
+      ],
+      "videos": [
+        {
+          "url": "https://youtu.be/jygYVkrwFd0?si=H5H-4ysBKkYIb1Y7",
+          "meta": "",
+          "progress": 0.2
+        },
+        {
+          "url": "https://youtu.be/AabAmWGmG14?si=Fh8nqgCdu_-COOkU",
+          "meta": "",
+          "progress": 0.5
+        }
+      ],
+      "couple": {
+        "answers": [
+          "너무 예뻐서 한눈에 반했어. 반한 줄 몰랐는데, 돌아보니 처음부터 이 사람이다 싶은 느낌이 있었던 것 같다.",
+          "정석적인 데이트도 해보고 싶네. 서프라이즈 같은 것도 해주고.",
+          "용감한 거. 불에 용감하게 맞서는…… 것도 좋지만 ㅋㅋ 감정을 드러내고 받아주는 데 서툰 티가 나는데도 해냈잖아. 그게 용감해서 멋있다고 생각해.",
+          ""
+        ]
+      },
+      "places": [
+        "집",
+        "붕어빵",
+        "하진이네 집"
+      ],
+      "alarms": [
+        {
+          "time": "07:30",
+          "label": "기상",
+          "on": true
+        },
+        {
+          "time": "07:31",
+          "label": "기상",
+          "on": true
+        },
+        {
+          "time": "07:35",
+          "label": "기상",
+          "on": true
+        },
+        {
+          "time": "07:40",
+          "label": "제발 기상",
+          "on": true
+        },
+        {
+          "time": "08:00",
+          "label": "늦음",
+          "on": true
+        },
+        {
+          "time": "08:15",
+          "label": "알람",
+          "on": true
+        },
+        {
+          "time": "11:10",
+          "label": "회의",
+          "on": false
+        },
+        {
+          "time": "13:30",
+          "label": "회의",
+          "on": false
+        },
+        {
+          "time": "15:30",
+          "label": "회의",
+          "on": false
+        },
+        {
+          "time": "19:00",
+          "label": "보고",
+          "on": true
+        },
+        {
+          "time": "20:00",
+          "label": "야근계",
+          "on": false
+        },
+        {
+          "time": "03:00",
+          "label": "퇴근 좀",
+          "on": true
+        }
+      ],
+      "instagram": {
+        "me": {
+          "user": "S2S2__x_x",
+          "name": "안가훤",
+          "bio": "PD",
+          "posts": 1,
+          "followers": "137K",
+          "following": "1,349",
+          "story": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22360%22%20height%3D%22640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%233a4668%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23b48fb0%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22360%22%20height%3D%22640%22%20fill%3D%22url%28%23g%29%22/%3E%3C/svg%3E"
+        },
+        "stories": [
+          {
+            "user": "100HJ1N",
+            "thumb": "",
+            "img": ""
+          },
+          {
+            "user": "Love_signal_",
+            "thumb": "",
+            "img": ""
+          },
+          {
+            "user": "error1occur22",
+            "thumb": "",
+            "img": ""
+          },
+          {
+            "user": "forever__gh0",
+            "thumb": "",
+            "img": ""
+          }
+        ],
+        "feed": [
+          {
+            "user": "S2S2__x_x",
+            "caption": "🤝❤️😚",
+            "likedBy": "100HJ1N",
+            "comments": "3,463",
+            "shares": "1,643",
+            "date": OPEN_MD,
+            "imgs": []
+          },
+          {
+            "user": "Love_signal_",
+            "caption": "#러브시그널3 마지막 화 공개 💌",
+            "likedBy": "100HJ1N",
+            "comments": "1,036",
+            "shares": "226",
+            "date": OPEN_MD,
+            "imgs": [],
+            "liked": true
+          },
+          {
+            "user": "Love_signal_",
+            "caption": "#러브시그널3 최커 모음 ZIP",
+            "likedBy": "100HJ1N",
+            "comments": "10.6K",
+            "shares": "3,731",
+            "date": OPEN_MD,
+            "imgs": [],
+            "liked": true
+          }
+        ],
+        "postList": [
+          {
+            "imgs": [],
+            "caption": "🤝❤️😚",
+            "likedBy": "100HJ1N",
+            "comments": "3,463",
+            "shares": "1,643",
+            "date": OPEN_MD
+          }
+        ],
+        "explore": [
+          "https://www.instagram.com/p/DesrNaVD9Xt/?cnvx=anBpaW5qMDkzcTMy",
+          "https://www.instagram.com/p/DdghryQGmJG/?jplx=MXhsYzhzYmM2Mjg2bg==",
+          "https://www.instagram.com/p/DQ58OuGk0Sh/?dmpr=Y3ZiaGM2c2FhMXRo",
+          "https://www.instagram.com/p/DXgeikckeU0/?lqvp=MXMzcXphYWZ0Z25pZg==",
+          "https://www.instagram.com/p/DJnuNeozz-j/?hvrq=MXNtdDB6OWphYzJkNA==",
+          "https://www.instagram.com/p/De3skfymlZs/?bqrl=ZG04eWkyMDhqNGdi",
+          "https://www.instagram.com/p/De3skfymlZs/?avpt=ZG04eWkyMDhqNGdi",
+          "https://www.instagram.com/p/DOlL6r9An3f/?evlk=eGlkMHo5bWV6N2Jp",
+          "https://www.instagram.com/reel/DEvxyAfSmAA/?jplx=b2w0NXF0OHIxZG9n"
+        ],
+        "dms": [
+          {
+            "user": "fan_haru_0412",
+            "name": "하루",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "두 분 진짜 사귀나요?",
+                "agoMin": 40,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "sea_jin.k",
+            "name": "진서",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "백하진이랑 사귀는 거 맞나요?",
+                "agoMin": 95,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "daily_mina__",
+            "name": "미나",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "데이트 너무 달달해요",
+                "agoMin": 170,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "chaaaeun_c",
+            "name": "채은",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "최커 말고 제발 현커ㅠㅠ",
+                "agoMin": 260,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "hyuk.watch",
+            "name": "혁",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "방송 잘 보고 있어요!",
+                "agoMin": 380
+              }
+            ]
+          },
+          {
+            "user": "rain_yeji",
+            "name": "예지",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "마지막 화 보고 울었어요ㅠㅠ 두 분 행복하세요",
+                "agoMin": 450,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "so.young_77",
+            "name": "소영",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "하진 님 웃을 때 PD님 쳐다보는 거 저만 본 거 아니죠?",
+                "agoMin": 540,
+                "unread": true
+              },
+              {
+                "from": "them",
+                "text": "답장 안 하셔도 돼요 ㅎㅎ 그냥 말하고 싶었어요",
+                "agoMin": 539,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "oneul_lee",
+            "name": "오늘",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "다큐처럼 찍으시던 분이 로맨스 주인공이 되셨네요 ㅋㅋ",
+                "agoMin": 640,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "jj_seoul",
+            "name": "지수",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "PD님 혹시 방송 끝나고도 계속 만나시는 거죠?? 제발 맞다고 해주세요",
+                "agoMin": 740,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "popcorn_yuna",
+            "name": "유나",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "팝콘 데이트 장면 열 번 돌려봤어요",
+                "agoMin": 860
+              }
+            ]
+          },
+          {
+            "user": "minho_k_93",
+            "name": "민호",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "러브시그널3 최고 커플은 두 분이에요",
+                "agoMin": 980,
+                "unread": true
+              },
+              {
+                "from": "them",
+                "text": "편집 너무 예뻤어요",
+                "agoMin": 979,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "doyeon.n",
+            "name": "도연",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "이거 연출 아니죠…? 진짜인 거죠?",
+                "agoMin": 1100,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "bbang_lover",
+            "name": "붕순",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "붕어빵 데이트 나오나요?? 예고에 살짝 나와서요",
+                "agoMin": 1240,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "leehyun_pd_fan",
+            "name": "현",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "가훤 PD님 팬이에요 예전 프로그램부터 봤어요. 이번엔 직접 출연까지 하시다니",
+                "agoMin": 1380,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "ara_0721",
+            "name": "아라",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "하진 님 인스타 알려주실 수 있나요?",
+                "agoMin": 1500,
+                "unread": true
+              },
+              {
+                "from": "them",
+                "text": "급한 건 아니에요 ㅎㅎ",
+                "agoMin": 1499,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "woo_seok",
+            "name": "우석",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "PD님 연애 잘하시네요 인정 ㅋㅋㅋ",
+                "agoMin": 1640
+              }
+            ]
+          },
+          {
+            "user": "sunny.d_",
+            "name": "써니",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "마지막 선택 장면에서 소리 질렀어요",
+                "agoMin": 1780,
+                "unread": true
+              },
+              {
+                "from": "them",
+                "text": "제발 결혼까지 가주세요",
+                "agoMin": 1779,
+                "unread": true
+              },
+              {
+                "from": "them",
+                "text": "이건 진심이에요",
+                "agoMin": 1778,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "kyu_na_",
+            "name": "규나",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "두 분 나이 차이 어떻게 되세요? 궁금해서요",
+                "agoMin": 1930,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "han.byul_",
+            "name": "한별",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "제 친구가 두 분 보고 연애 시작했대요 감사합니다",
+                "agoMin": 2080,
+                "unread": true
+              },
+              {
+                "from": "them",
+                "text": "책임지세요 ㅋㅋ",
+                "agoMin": 2079,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "rewind_jay",
+            "name": "제이",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "방송 끝났는데 후일담 같은 거 없나요ㅠㅠ",
+                "agoMin": 2250
+              }
+            ]
+          },
+          {
+            "user": "jiwon_p",
+            "name": "지원",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "하진 님 사진 더 올려주세요 제발",
+                "agoMin": 2420,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "min.sol_",
+            "name": "민솔",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "'형'이라고 부르는 장면에서 심장 멎는 줄 알았어요",
+                "agoMin": 2600,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "gwang_chul",
+            "name": "광철",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "현커라고 믿고 갑니다… 아니라고 하지 마세요",
+                "agoMin": 2800,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "somi_log",
+            "name": "소미",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "혹시 하진 님이랑 같이 사는 건가요?? 집 데이트 장면 보고 궁금해서요",
+                "agoMin": 3000,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "taehee_o",
+            "name": "태희",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "PD님 연기 안 하시는 게 눈에 보여요 ㅋㅋ 진심이 느껴져요",
+                "agoMin": 3250,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "season4_pls",
+            "name": "시즌4",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "시즌4 나오면 또 PD 하시나요?",
+                "agoMin": 3520,
+                "unread": true
+              },
+              {
+                "from": "them",
+                "text": "이제 출연은 안 하시겠죠 ㅋㅋ",
+                "agoMin": 3519,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "marsh_mellow_",
+            "name": "마시",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "마시멜로 구워 먹는 장면 어디서 찍었어요?",
+                "agoMin": 3800,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "ye_rin_92",
+            "name": "예린",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "하진 님 팝콘 먹는 거 너무 귀여웠어요",
+                "agoMin": 4100,
+                "unread": true
+              },
+              {
+                "from": "them",
+                "text": "그걸 보는 PD님 눈빛도요",
+                "agoMin": 4099,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "nightowl_ss",
+            "name": "새벽",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "오늘 새벽까지 몰아봤어요 다음 시즌은 언제인가요",
+                "agoMin": 4500,
+                "unread": true
+              }
+            ]
+          },
+          {
+            "user": "forever_hj_",
+            "name": "영원",
+            "msgs": [
+              {
+                "from": "them",
+                "text": "응원합니다 오래오래 예쁘게 만나세요",
+                "agoMin": 4900
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "messages": [
+      {
+        "name": "하진이",
+        "msgs": [
+          {
+            "from": "me",
+            "text": "팝콘 양념나초맛이 있는데요?",
+            "at": "11/23 19:46"
+          },
+          {
+            "from": "them",
+            "text": "그게 뭔데요…?",
+            "at": "11/23 19:46"
+          },
+          {
+            "from": "them",
+            "text": "카라멜은요 ㅋㅋ",
+            "at": "11/23 19:46"
+          },
+          {
+            "from": "me",
+            "text": "그건 당연히 담았지",
+            "at": "11/23 19:46"
+          },
+          {
+            "from": "me",
+            "text": "근데 궁금하지 않아요?",
+            "at": "11/23 19:46"
+          },
+          {
+            "from": "them",
+            "text": "같이 먹어요….",
+            "at": "11/23 19:46"
+          },
+          {
+            "from": "me",
+            "text": "역시 좋아할 줄 알았어",
+            "at": "11/23 19:46"
+          },
+          {
+            "from": "them",
+            "text": "ㅠㅠ빨리 와요",
+            "at": "11/23 19:46"
+          },
+          {
+            "from": "me",
+            "text": "내려와 있어요",
+            "at": "11/24 13:08"
+          },
+          {
+            "from": "them",
+            "text": "저도 갈게요!",
+            "at": "11/24 13:08"
+          },
+          {
+            "from": "me",
+            "text": "짐 들고 갈게요",
+            "at": "11/24 15:33"
+          },
+          {
+            "from": "me",
+            "text": "차에 먼저 타 있어요 ㅋㅋ",
+            "at": "11/24 15:33"
+          },
+          {
+            "from": "them",
+            "text": "나올 때 과자도요",
+            "at": "11/24 18:42"
+          },
+          {
+            "from": "me",
+            "text": "챙겼죠 ㅋㅋ 김치맛",
+            "at": "11/24 18:42"
+          },
+          {
+            "from": "me",
+            "text": "마시멜로도 챙겨 갈까?",
+            "at": "11/24 18:42"
+          },
+          {
+            "from": "them",
+            "text": "그거 맛이 궁금하긴 해요 ㅎㅎ",
+            "at": "11/24 18:42"
+          },
+          {
+            "from": "them",
+            "text": "마시멜로 좋아요 이따 구워먹어요",
+            "at": "11/24 18:42"
+          },
+          {
+            "from": "me",
+            "text": "데이트 재밌었어요",
+            "at": "11/25 11:03"
+          },
+          {
+            "from": "me",
+            "text": "어제 엄청 잘 자더라",
+            "at": "11/25 11:03"
+          },
+          {
+            "from": "them",
+            "text": "ㅎㅎ 저 아침에 얼굴 엄청 부었죠",
+            "at": "11/25 11:03"
+          },
+          {
+            "from": "them",
+            "text": "못생겼다고 생각하신 거 아니에요?",
+            "at": "11/25 11:03"
+          },
+          {
+            "from": "me",
+            "text": "부어서 귀엽던데?",
+            "at": "11/25 11:03"
+          },
+          {
+            "from": "me",
+            "text": "얼굴이 동그래서 ㅋㅋㅋㅋ",
+            "at": "11/25 11:03"
+          },
+          {
+            "from": "them",
+            "text": "가훤 씨는 왜 별로 안 부었어요?ㅠㅠ",
+            "at": "11/25 11:03"
+          },
+          {
+            "from": "them",
+            "text": "불공평하다",
+            "at": "11/25 11:03"
+          },
+          {
+            "from": "me",
+            "text": "따뜻해서 더 부은 거 아니에요?",
+            "at": "11/25 11:03"
+          },
+          {
+            "from": "me",
+            "text": "전 얼굴에 바람 맞아서 ㅋㅋ 빠졌나 봐",
+            "at": "11/25 11:03"
+          },
+          {
+            "from": "them",
+            "text": "그런가…",
+            "at": "11/25 11:03"
+          },
+          {
+            "from": "me",
+            "text": "부어서 귀엽다니까요 ㅎㅎ",
+            "at": "11/25 11:03"
+          },
+          {
+            "from": "them",
+            "text": "내일 봐요 ㅎㅎ",
+            "at": "11/26 19:37"
+          },
+          {
+            "from": "me",
+            "text": "어디부터 갈까요",
+            "at": "11/26 19:37"
+          },
+          {
+            "from": "me",
+            "text": "붕해인 붕어빵 먹으러 가고 싶긴 한데",
+            "at": "11/26 19:37"
+          },
+          {
+            "from": "them",
+            "text": "ㅋㅋㅋㅋㅋㅋ",
+            "at": "11/26 19:37"
+          },
+          {
+            "from": "them",
+            "text": "알았어요!",
+            "at": "11/26 19:37"
+          },
+          {
+            "from": "me",
+            "text": "백꾸 사진도 보고 싶긴 한데",
+            "at": "11/26 19:37"
+          },
+          {
+            "from": "them",
+            "text": "그만 놀리면 좋겠다ㅠ",
+            "at": "11/26 19:37"
+          },
+          {
+            "from": "me",
+            "text": "진담인데?",
+            "at": "11/26 19:37"
+          },
+          {
+            "from": "them",
+            "text": "그럼 가훤 씨도 어릴 때 사진 보여주면",
+            "at": "11/26 19:37"
+          },
+          {
+            "from": "them",
+            "text": "저도 보여줄게요",
+            "at": "11/26 19:37"
+          },
+          {
+            "from": "me",
+            "text": "아",
+            "at": "11/26 19:37"
+          },
+          {
+            "from": "me",
+            "text": "찾아봐야 돼",
+            "at": "11/26 19:37"
+          },
+          {
+            "from": "me",
+            "text": "좀 옛날이야",
+            "at": "11/26 19:37"
+          },
+          {
+            "from": "them",
+            "text": "ㅋㅋ 꼭이에요",
+            "at": "11/26 19:37"
+          },
+          {
+            "from": "me",
+            "text": "알았어요 ㅋㅋㅋㅋ",
+            "at": "11/26 19:37"
+          },
+          {
+            "from": "them",
+            "text": "얼른 가요",
+            "at": "11/27 10:34"
+          },
+          {
+            "from": "me",
+            "text": "차로 갈게요",
+            "at": "11/27 10:34"
+          },
+          {
+            "from": "me",
+            "text": "하진 씨 뭐 해요?",
+            "at": "12/01 11:36"
+          },
+          {
+            "from": "me",
+            "text": "내일 시간 비면 볼까?",
+            "at": "12/01 11:36"
+          },
+          {
+            "from": "me",
+            "text": "방송 끝나도 연락하기로 했잖아요",
+            "at": "12/01 11:36"
+          },
+          {
+            "from": "them",
+            "text": "내일 괜찮아요",
+            "at": "12/01 11:36"
+          },
+          {
+            "from": "me",
+            "text": "그럼 데이트해요 우리 ㅎㅎ",
+            "at": "12/01 11:36"
+          },
+          {
+            "from": "them",
+            "text": "데이트예요? ㅋㅋ",
+            "at": "12/01 11:36"
+          },
+          {
+            "from": "me",
+            "text": "데이트지",
+            "at": "12/01 11:36"
+          },
+          {
+            "from": "me",
+            "text": "근데 있잖아요",
+            "at": "12/01 13:09"
+          },
+          {
+            "from": "me",
+            "text": "왜 이제 형이라고 안 불러요?",
+            "at": "12/01 13:09"
+          },
+          {
+            "from": "me",
+            "text": "듣기 좋았는데",
+            "at": "12/01 13:09"
+          },
+          {
+            "from": "them",
+            "text": "아",
+            "at": "12/01 13:09"
+          },
+          {
+            "from": "them",
+            "text": "형 소리 좋아하는 줄은 몰랐는데",
+            "at": "12/01 13:09"
+          },
+          {
+            "from": "them",
+            "text": "너무 혼자 부르나 싶어서요",
+            "at": "12/01 13:09"
+          },
+          {
+            "from": "me",
+            "text": "형이라고 해주세요 ㅎㅎ",
+            "at": "12/01 13:09"
+          },
+          {
+            "from": "me",
+            "text": "그럼 나도 슬쩍 하진이라고 부르게",
+            "at": "12/01 13:09"
+          },
+          {
+            "from": "me",
+            "text": "좀 별론가?",
+            "at": "12/01 13:09"
+          },
+          {
+            "from": "them",
+            "text": "형",
+            "at": "12/01 13:09"
+          },
+          {
+            "from": "them",
+            "text": "가훤이 형",
+            "at": "12/01 13:09"
+          },
+          {
+            "from": "them",
+            "text": "반말도 좋아요",
+            "at": "12/01 13:09"
+          },
+          {
+            "from": "me",
+            "text": "거봐 ㅎㅎ",
+            "at": "12/01 13:09"
+          },
+          {
+            "from": "me",
+            "text": "귀엽잖아",
+            "at": "12/01 13:09"
+          },
+          {
+            "from": "them",
+            "text": "저 귀엽다고 보는 거 형밖에 없을걸요?",
+            "at": "12/01 13:09"
+          },
+          {
+            "from": "me",
+            "text": "그럴 리가 없는데",
+            "at": "12/01 13:09"
+          },
+          {
+            "from": "me",
+            "text": "내일 몇 시에 볼래?",
+            "at": "12/01 13:09"
+          },
+          {
+            "from": "them",
+            "text": "1시 어때요?",
+            "at": "12/01 13:09"
+          },
+          {
+            "from": "me",
+            "text": "집으로 데리러 갈게",
+            "at": "12/01 13:09"
+          },
+          {
+            "from": "me",
+            "text": "조심히 들어가",
+            "at": "12/02 21:06"
+          },
+          {
+            "from": "them",
+            "text": "형도요",
+            "at": "12/02 21:06"
+          },
+          {
+            "from": "them",
+            "text": "형",
+            "at": "12/02 21:06"
+          },
+          {
+            "from": "them",
+            "text": "좋아해요",
+            "at": "12/02 21:06"
+          },
+          {
+            "from": "me",
+            "text": "ㅋㅋㅋㅋ 나도 좋아해",
+            "at": "12/02 21:06"
+          },
+          {
+            "from": "me",
+            "text": "너무 좋아해",
+            "at": "12/02 21:06"
+          },
+          {
+            "from": "me",
+            "text": "내가 더 좋아해 너",
+            "at": "12/02 21:06"
+          },
+          {
+            "from": "them",
+            "text": "아닐걸요?",
+            "at": "12/02 21:06"
+          },
+          {
+            "from": "them",
+            "text": "내가 형 더 많이 좋아해요",
+            "at": "12/02 21:06"
+          },
+          {
+            "from": "them",
+            "text": "진짜로",
+            "at": "12/02 21:06"
+          },
+          {
+            "from": "me",
+            "text": "내가 훨씬 더 많이 좋아해",
+            "at": "12/02 21:06"
+          },
+          {
+            "from": "me",
+            "text": "인정할 때까지 보여주는 수밖에 없겠네 ㅋㅋ",
+            "at": "12/02 21:06"
+          },
+          {
+            "from": "them",
+            "text": "이건 또 질 수 없는데",
+            "at": "12/02 21:06"
+          },
+          {
+            "from": "them",
+            "text": "이제 얼른 가요 ㅋㅋ",
+            "at": "12/02 21:06"
+          },
+          {
+            "from": "me",
+            "text": "ㅋㅋㅋㅋ 응 좋아해",
+            "at": "12/02 21:06"
+          },
+          {
+            "from": "them",
+            "text": "저도요",
+            "at": "12/02 21:06"
+          }
+        ],
+        "replies": [
+          {
+            "keys": [
+              "사랑해"
+            ],
+            "text": [
+              [
+                "형",
+                "저도 사랑해요"
+              ]
+            ]
+          },
+          {
+            "keys": [
+              "좋아해"
+            ],
+            "text": "제가 더 많이 좋아해요"
+          },
+          {
+            "keys": [
+              "보고 싶어",
+              "보고싶어"
+            ],
+            "text": "저도 보고 싶어요"
+          }
+        ]
+      },
+      {
+        "name": "러브시그널3 PD님",
+        "msgs": [
+          {
+            "from": "them",
+            "text": "가훤 씨, 문자는 이쪽으로 주시면 돼요.",
+            "at": "11/21 20:00"
+          },
+          {
+            "from": "me",
+            "text": "감사합니다",
+            "at": "11/21 20:00"
+          },
+          {
+            "from": "me",
+            "text": "카라멜 팝콘에 환타 포도 사줄까요?",
+            "at": "11/21 20:00"
+          },
+          {
+            "from": "me",
+            "text": "백하진 씨한테 보내주세요",
+            "at": "11/21 20:00"
+          },
+          {
+            "from": "them",
+            "text": "가훤 씨, 문자 왔어요.",
+            "at": "11/21 22:03"
+          },
+          {
+            "from": "them",
+            "text": "그림 보러 가도 돼요?",
+            "at": "11/21 22:03"
+          },
+          {
+            "from": "me",
+            "text": "내일 봐요 블랑쉬 잊지 말고",
+            "at": "11/22 20:41"
+          },
+          {
+            "from": "me",
+            "text": "백하진 씨요",
+            "at": "11/22 20:41"
+          },
+          {
+            "from": "them",
+            "text": "네~",
+            "at": "11/22 20:41"
+          },
+          {
+            "from": "me",
+            "text": "늦어서 죄송해요ㅠ",
+            "at": "11/23 21:03"
+          },
+          {
+            "from": "me",
+            "text": "감기 조심하세요",
+            "at": "11/23 21:03"
+          },
+          {
+            "from": "me",
+            "text": "백하진 씨요",
+            "at": "11/23 21:03"
+          },
+          {
+            "from": "them",
+            "text": "☃️🍿",
+            "at": "11/23 22:06"
+          },
+          {
+            "from": "me",
+            "text": "어제 심심하더라고요",
+            "at": "11/24 20:30"
+          },
+          {
+            "from": "me",
+            "text": "백하진 씨요",
+            "at": "11/24 20:30"
+          },
+          {
+            "from": "them",
+            "text": "같이 가는 거 나만 기대한 거 아니죠? 가훤 씨랑 같이 가게 돼서 좋아요.",
+            "at": "11/24 21:02"
+          },
+          {
+            "from": "me",
+            "text": "종종 생각나면 연락도 해주세요 한밤중 새벽이라도",
+            "at": "11/25 20:45"
+          },
+          {
+            "from": "me",
+            "text": "백하진 씨요",
+            "at": "11/25 20:45"
+          },
+          {
+            "from": "them",
+            "text": "리와인드 안가훤, 진짜 효과 있어요?",
+            "at": "11/25 22:01"
+          },
+          {
+            "from": "me",
+            "text": "다음에도 손만 잡고 잘까요?",
+            "at": "11/26 20:57"
+          },
+          {
+            "from": "me",
+            "text": "백하진 씨요",
+            "at": "11/26 20:57"
+          },
+          {
+            "from": "them",
+            "text": "추워 보여서 그런데 올라올래요?",
+            "at": "11/26 21:32"
+          },
+          {
+            "from": "me",
+            "text": "https://url.kr/kxfqfz",
+            "at": "11/27 20:19"
+          },
+          {
+            "from": "them",
+            "text": "백하진 씨요?",
+            "at": "11/27 20:19"
+          },
+          {
+            "from": "me",
+            "text": "ㅋㅋ 네ㅠ",
+            "at": "11/27 20:19"
+          },
+          {
+            "from": "them",
+            "text": "잘 잤어요? 난 가훤 씨 때문에 못 잤는데.",
+            "at": "11/28 09:05"
+          },
+          {
+            "from": "me",
+            "text": "못 볼 때도 하진 씨가 생각나는 것 같아요",
+            "at": "11/28 20:14"
+          },
+          {
+            "from": "them",
+            "text": "최종 선택 골라주세요",
+            "at": "11/29 18:15"
+          },
+          {
+            "from": "me",
+            "text": "ㅋㅋㅋㅋ",
+            "at": "11/29 18:15"
+          },
+          {
+            "from": "them",
+            "text": "ㅋㅋㅋㅋ",
+            "at": "11/29 18:15"
+          },
+          {
+            "from": "me",
+            "text": "백하진 씨요",
+            "at": "11/29 18:15"
+          },
+          {
+            "from": "them",
+            "text": "마지막 문자예요",
+            "at": "11/29 22:05"
+          },
+          {
+            "from": "them",
+            "text": "가훤 씨 옆에 있으면 계속 긴장하고 기대하게 돼요.",
+            "at": "11/29 22:05"
+          },
+          {
+            "from": "me",
+            "text": "감사합니다 PD님",
+            "at": "11/29 22:05"
+          },
+          {
+            "from": "them",
+            "text": "저희 2박 3일 펜션 협찬 있는 거 아시죠?",
+            "at": "11/29 22:05"
+          },
+          {
+            "from": "me",
+            "text": "그것도 진짜 감사하게 생각하고 있습니다",
+            "at": "11/29 22:05"
+          },
+          {
+            "from": "them",
+            "text": "그래요 ㅋㅋㅋㅋ",
+            "at": "11/29 22:05"
+          }
+        ]
+      },
+      {
+        "name": "저장되지 않은 번호",
+        "msgs": [
+          {
+            "from": "me",
+            "text": "꽃 픽업 예약할게요",
+            "at": "11/26 13:09"
+          },
+          {
+            "from": "me",
+            "text": "3번으로 해주시고 아침에 가도 괜찮나요?",
+            "at": "11/26 13:09"
+          },
+          {
+            "from": "them",
+            "text": "10:00~22:00 픽업 가능하세요 *^^*",
+            "at": "11/26 13:09"
+          },
+          {
+            "from": "me",
+            "text": "10시에 갈게요",
+            "at": "11/26 13:09"
+          },
+          {
+            "from": "them",
+            "text": "네 준비해 두겠습니다 *^^*",
+            "at": "11/26 13:09"
+          }
+        ]
+      },
+      {
+        "name": "아버지",
+        "msgs": [
+          {
+            "from": "them",
+            "text": "촬영 끝났니?",
+            "at": "11/30 16:03"
+          },
+          {
+            "from": "me",
+            "text": "네 ㅋㅋ 이번에 집에 가는 데이트 있었는데",
+            "at": "11/30 16:03"
+          },
+          {
+            "from": "me",
+            "text": "출연 싫어하실까 봐 저희 집으로 했어요",
+            "at": "11/30 16:03"
+          },
+          {
+            "from": "them",
+            "text": "나는 유명해지고 싶다",
+            "at": "11/30 16:03"
+          },
+          {
+            "from": "me",
+            "text": "사실 이럴까 봐 저희 집으로 했어요",
+            "at": "11/30 16:03"
+          },
+          {
+            "from": "them",
+            "text": "섭섭하다",
+            "at": "11/30 16:03"
+          },
+          {
+            "from": "me",
+            "text": "ㅋㅋㅋㅋㅋㅋㅋ 방송 이번에",
+            "at": "11/30 16:03"
+          },
+          {
+            "from": "me",
+            "text": "엄마랑 같이 봐요",
+            "at": "11/30 16:03"
+          },
+          {
+            "from": "them",
+            "text": "알았다 집도 한번 들러라",
+            "at": "11/30 16:03"
+          },
+          {
+            "from": "me",
+            "text": "알았어요",
+            "at": "11/30 16:03"
+          }
+        ]
+      },
+      {
+        "name": "막내 작가님",
+        "msgs": [
+          {
+            "from": "me",
+            "text": "선착순 1 야식",
+            "at": "11/13 03:41"
+          },
+          {
+            "from": "them",
+            "text": "저요저요",
+            "at": "11/13 03:41"
+          },
+          {
+            "from": "me",
+            "text": "축하합니다 작가님은 야식입니다",
+            "at": "11/13 03:41"
+          },
+          {
+            "from": "them",
+            "text": "와 내가 이딴 데 당첨되다니 감사합니다",
+            "at": "11/13 03:41"
+          },
+          {
+            "from": "them",
+            "text": "오늘은 집에 갈 수 있나요?",
+            "at": "11/14 16:19"
+          },
+          {
+            "from": "me",
+            "text": "두고봅시다",
+            "at": "11/14 16:19"
+          },
+          {
+            "from": "them",
+            "text": "메인 작가님 말에 반박하지 마세요",
+            "at": "11/14 16:19"
+          },
+          {
+            "from": "them",
+            "text": "회의 길어지니까",
+            "at": "11/14 16:19"
+          },
+          {
+            "from": "me",
+            "text": "아 죄송합니다",
+            "at": "11/14 16:19"
+          },
+          {
+            "from": "them",
+            "text": "나만 두고 연차를 써? 배신자",
+            "at": "11/20 04:06"
+          },
+          {
+            "from": "me",
+            "text": "아직 일 중?",
+            "at": "11/20 04:06"
+          },
+          {
+            "from": "me",
+            "text": "자연스레 말을 놓은 걸 보니 일 중이네요",
+            "at": "11/20 04:06"
+          },
+          {
+            "from": "them",
+            "text": "연애 성공 못 하고 오기만 하세요",
+            "at": "11/20 04:06"
+          },
+          {
+            "from": "them",
+            "text": "어제 제정신이 아니었네요",
+            "at": "11/21 10:46"
+          },
+          {
+            "from": "me",
+            "text": "하루이틀인가요",
+            "at": "11/21 10:46"
+          },
+          {
+            "from": "them",
+            "text": "촬영 어떠세요",
+            "at": "11/21 10:46"
+          },
+          {
+            "from": "them",
+            "text": "우리 쪽 출연시킬 인재 발견?",
+            "at": "11/21 10:46"
+          },
+          {
+            "from": "me",
+            "text": "이상형 발견",
+            "at": "11/21 10:46"
+          },
+          {
+            "from": "them",
+            "text": "배신자야",
+            "at": "11/21 10:46"
+          },
+          {
+            "from": "me",
+            "text": "보통 사람들은 이 시각에 자나?",
+            "at": "11/23 02:31"
+          },
+          {
+            "from": "them",
+            "text": "일단 저희 스튜디오는 다 깨어 있어요",
+            "at": "11/23 02:31"
+          },
+          {
+            "from": "me",
+            "text": "그치? 일찍 자니까 섭섭하네…",
+            "at": "11/23 02:31"
+          },
+          {
+            "from": "them",
+            "text": "누가",
+            "at": "11/23 02:31"
+          },
+          {
+            "from": "me",
+            "text": "이상형",
+            "at": "11/23 02:31"
+          },
+          {
+            "from": "them",
+            "text": "가라",
+            "at": "11/23 02:31"
+          },
+          {
+            "from": "me",
+            "text": "ㅋㅋ",
+            "at": "11/23 02:31"
+          },
+          {
+            "from": "them",
+            "text": "어떻게 되어가요",
+            "at": "11/27 18:07"
+          },
+          {
+            "from": "me",
+            "text": "연락 없는 거 보면 눈치를 채셔야죠",
+            "at": "11/27 18:07"
+          },
+          {
+            "from": "them",
+            "text": "출연시키자",
+            "at": "11/27 18:07"
+          },
+          {
+            "from": "me",
+            "text": "저만 보려고요",
+            "at": "11/27 18:07"
+          },
+          {
+            "from": "them",
+            "text": "피디님도 출연이에요",
+            "at": "11/27 18:07"
+          },
+          {
+            "from": "me",
+            "text": "그걸 몰랐네",
+            "at": "11/27 18:07"
+          }
+        ]
+      }
+    ],
+    "kakao": {
+      "me": {
+        "name": "안가훤",
+        "status": ""
+      },
+      "pay": 231043,
+      "friendCount": 471,
+      "friends": [
+        {
+          "name": "하진이",
+          "favorite": true,
+          "status": ""
+        }
+      ],
+      "chats": [
+        {
+          "name": "하진이",
+          "msgs": [
+            {
+              "from": "me",
+              "text": "내일 데리러 갈게",
+              "at": "12/03 22:07"
+            },
+            {
+              "from": "them",
+              "text": "아침에 나가는데 괜찮아요?",
+              "at": "12/03 22:07"
+            },
+            {
+              "from": "me",
+              "text": "응 ㅋㅋ",
+              "at": "12/03 22:08"
+            },
+            {
+              "from": "me",
+              "text": "보고 싶어서",
+              "at": "12/03 22:08"
+            },
+            {
+              "from": "them",
+              "text": "ㅎㅎ 저도요",
+              "at": "12/03 22:08"
+            },
+            {
+              "from": "them",
+              "text": "형 프로그램 보고 있어요",
+              "at": "12/04 18:46"
+            },
+            {
+              "from": "me",
+              "text": "같이 보자니까 ㅋㅋ",
+              "at": "12/04 18:46"
+            },
+            {
+              "from": "them",
+              "text": "같이 보면 안 보게 되잖아요",
+              "at": "12/04 18:46"
+            },
+            {
+              "from": "me",
+              "text": "그건 그래 ㅋㅋㅋㅋ",
+              "at": "12/04 18:47"
+            },
+            {
+              "from": "me",
+              "text": "집 앞이야",
+              "at": "12/05 09:43"
+            },
+            {
+              "from": "them",
+              "text": "잠시만요!!",
+              "at": "12/05 09:44"
+            },
+            {
+              "from": "me",
+              "text": "같이 아침 먹고 출근해",
+              "at": "12/05 09:44"
+            },
+            {
+              "from": "me",
+              "text": "ㅠㅠ 생각해 봤어?",
+              "at": "12/05 20:54"
+            },
+            {
+              "from": "them",
+              "text": "같이 사는 거 좋은데",
+              "at": "12/05 20:55"
+            },
+            {
+              "from": "them",
+              "text": "저 아침에 부어서",
+              "at": "12/05 20:55"
+            },
+            {
+              "from": "them",
+              "text": "못생긴 얼굴 보여주게 되면 어떡해요",
+              "at": "12/05 20:56"
+            },
+            {
+              "from": "me",
+              "text": "그런 걱정을 왜 해",
+              "at": "12/05 20:56"
+            },
+            {
+              "from": "me",
+              "text": "네가 안 예쁜 걸 본 적이 없는데",
+              "at": "12/05 20:56"
+            },
+            {
+              "from": "them",
+              "text": "형 콩깍지예요",
+              "at": "12/05 20:56"
+            },
+            {
+              "from": "me",
+              "text": "안 벗겨져ㅠㅠ",
+              "at": "12/05 20:57"
+            },
+            {
+              "from": "them",
+              "text": "ㅎㅎ 그건 잘됐는데요?",
+              "at": "12/05 20:57"
+            },
+            {
+              "from": "me",
+              "text": "됐어 붕어빵 굽는 법 마스터했어",
+              "at": "12/06 13:13"
+            },
+            {
+              "from": "them",
+              "text": "믿어도 돼요?",
+              "at": "12/06 14:01"
+            },
+            {
+              "from": "me",
+              "text": "안 될 것 같다",
+              "at": "12/06 14:03"
+            },
+            {
+              "from": "them",
+              "text": "그새 뭘 한 거예요",
+              "at": "12/06 14:03"
+            },
+            {
+              "from": "me",
+              "text": "후라이팬으로 연습",
+              "at": "12/06 14:03"
+            },
+            {
+              "from": "them",
+              "text": "형",
+              "at": "12/06 14:03"
+            },
+            {
+              "from": "them",
+              "text": "집에 화재경보기 있죠?",
+              "at": "12/06 14:03"
+            },
+            {
+              "from": "me",
+              "text": "걱정 마 하진이가 나 지켜줄 거야",
+              "at": "12/06 14:03"
+            },
+            {
+              "from": "them",
+              "text": "형ㅠㅠ",
+              "at": "12/06 14:04"
+            },
+            {
+              "from": "me",
+              "text": "슈크림 붕어빵 3개 주문이요",
+              "at": "12/07 17:51"
+            },
+            {
+              "from": "them",
+              "text": "주문 받았습니다~",
+              "at": "12/07 17:55"
+            },
+            {
+              "from": "me",
+              "text": "맛있게 해주세요 사랑을 담아서",
+              "at": "12/07 17:55"
+            },
+            {
+              "from": "them",
+              "text": "슈는 조금 사랑은 많이 담을게요",
+              "at": "12/07 17:55"
+            },
+            {
+              "from": "me",
+              "text": "그럼 퇴근길 기사님도 출발",
+              "at": "12/07 17:56"
+            },
+            {
+              "from": "them",
+              "text": "따끈하게 먹을 수 있게",
+              "at": "12/07 17:56"
+            },
+            {
+              "from": "them",
+              "text": "준비할게요",
+              "at": "12/07 18:04"
+            },
+            {
+              "from": "me",
+              "text": "손님 왔다갔구나",
+              "at": "12/07 18:04"
+            },
+            {
+              "from": "them",
+              "text": "네 ㅎㅎ",
+              "at": "12/07 18:05"
+            },
+            {
+              "from": "me",
+              "text": "럽시 벌써 공개됐네",
+              "at": "12/08 11:05"
+            },
+            {
+              "from": "me",
+              "text": "같이 볼 거지?",
+              "at": "12/08 11:05"
+            },
+            {
+              "from": "them",
+              "text": "당연하죠",
+              "at": "12/08 11:06"
+            }
+          ],
+          "replies": [
+            {
+              "keys": [
+                "갈게",
+                "가"
+              ],
+              "text": "빨리 와요"
+            }
+          ]
+        },
+        {
+          "name": "온더룰",
+          "msgs": [
+            {
+              "from": "them",
+              "text": "조연출 어디 갔니",
+              "at": "08/07 19:03",
+              "who": "김 PD님"
+            },
+            {
+              "from": "me",
+              "text": "소품 보고 왔습니다",
+              "at": "08/07 19:03"
+            },
+            {
+              "from": "them",
+              "text": "ㅇㅋ",
+              "at": "08/07 19:03",
+              "who": "김 PD님"
+            },
+            {
+              "from": "me",
+              "text": "넵",
+              "at": "08/07 19:03"
+            },
+            {
+              "from": "them",
+              "text": "헬리는",
+              "at": "08/08 03:51",
+              "who": "김 PD님"
+            },
+            {
+              "from": "me",
+              "text": "준비 다 됐습니다",
+              "at": "08/08 03:51"
+            },
+            {
+              "from": "them",
+              "text": "수고하셨습니다",
+              "at": "08/09 16:40",
+              "who": "막내 작가님"
+            },
+            {
+              "from": "them",
+              "text": "오늘 당직 누구",
+              "at": "08/09 18:16",
+              "who": "박 작가님"
+            },
+            {
+              "from": "them",
+              "text": "저요",
+              "at": "08/09 18:16",
+              "who": "막내 작가님"
+            },
+            {
+              "from": "them",
+              "text": "막내가 수고해",
+              "at": "08/09 18:16",
+              "who": "박 작가님"
+            },
+            {
+              "from": "them",
+              "text": "넵넵",
+              "at": "08/09 18:16",
+              "who": "막내 작가님"
+            },
+            {
+              "from": "them",
+              "text": "김피디님 저 좀 볼까요?",
+              "at": "08/10 02:33",
+              "who": "이 작가님"
+            },
+            {
+              "from": "me",
+              "text": "피디님 지금 모니터링 돌리고 계십니다",
+              "at": "08/10 02:33"
+            },
+            {
+              "from": "them",
+              "text": "그쪽으로 갈게요",
+              "at": "08/10 02:33",
+              "who": "이 작가님"
+            },
+            {
+              "from": "them",
+              "text": "나 이 프로그램 못 해 먹겠다",
+              "at": "08/10 03:01",
+              "who": "김 PD님"
+            },
+            {
+              "from": "them",
+              "text": "ㅠㅠ",
+              "at": "08/10 03:02",
+              "who": "막내 작가님"
+            },
+            {
+              "from": "them",
+              "text": "뭐 하세요 피디님?",
+              "at": "08/10 03:02",
+              "who": "이 작가님"
+            },
+            {
+              "from": "them",
+              "text": "준비 다 됐나요?",
+              "at": "08/11 06:17",
+              "who": "김 PD님"
+            },
+            {
+              "from": "me",
+              "text": "넵",
+              "at": "08/11 06:17"
+            },
+            {
+              "from": "them",
+              "text": "ㅇㅋ",
+              "at": "08/11 06:17",
+              "who": "김 PD님"
+            },
+            {
+              "from": "me",
+              "text": "수고하셨습니다",
+              "at": "08/12 21:28"
+            },
+            {
+              "from": "them",
+              "text": "수고하셨습니다",
+              "at": "08/12 21:28",
+              "who": "막내 작가님"
+            },
+            {
+              "from": "them",
+              "text": "수고",
+              "at": "08/12 21:29",
+              "who": "김 PD님"
+            },
+            {
+              "from": "them",
+              "text": "수고했어요^^",
+              "at": "08/12 21:29",
+              "who": "이 작가님"
+            }
+          ],
+          "count": 13
+        },
+        {
+          "name": "김 PD님",
+          "msgs": [
+            {
+              "from": "them",
+              "text": "예고 괜찮네 3번",
+              "at": "09/19 03:45"
+            },
+            {
+              "from": "me",
+              "text": "넵 감사합니다",
+              "at": "09/19 03:46"
+            },
+            {
+              "from": "them",
+              "text": "근데 효과음 좀 덜고 자막을 좀 더 가볍게 가자",
+              "at": "09/19 03:49"
+            },
+            {
+              "from": "them",
+              "text": "요새 애들 느낌 알지",
+              "at": "09/19 03:49"
+            },
+            {
+              "from": "me",
+              "text": "넵",
+              "at": "09/19 03:49"
+            },
+            {
+              "from": "me",
+              "text": "수정본 보냈습니다",
+              "at": "09/19 04:31"
+            },
+            {
+              "from": "them",
+              "text": "가독성이 떨어진다",
+              "at": "09/19 04:33"
+            },
+            {
+              "from": "me",
+              "text": "넵",
+              "at": "09/19 04:33"
+            },
+            {
+              "from": "me",
+              "text": "수정본 보냈습니다",
+              "at": "09/19 05:04"
+            },
+            {
+              "from": "me",
+              "text": "저 잠깐 편집실이요",
+              "at": "09/19 05:04"
+            },
+            {
+              "from": "them",
+              "text": "일어나면 자막색을 튀게 바꿔봐",
+              "at": "09/19 05:05"
+            },
+            {
+              "from": "me",
+              "text": "수정본 보냈습니다",
+              "at": "09/19 10:39"
+            },
+            {
+              "from": "them",
+              "text": "처음 게 제일 낫다",
+              "at": "09/19 11:41"
+            },
+            {
+              "from": "them",
+              "text": "그걸로 가자",
+              "at": "09/19 11:41"
+            },
+            {
+              "from": "me",
+              "text": "넵",
+              "at": "09/19 11:41"
+            },
+            {
+              "from": "them",
+              "text": "오늘은 들어가 봐",
+              "at": "10/01 18:25"
+            },
+            {
+              "from": "me",
+              "text": "넵",
+              "at": "10/01 18:25"
+            },
+            {
+              "from": "me",
+              "text": "이 작가님이 기사자료 보내셨대요",
+              "at": "10/01 18:31"
+            },
+            {
+              "from": "them",
+              "text": "ㅇㅋ",
+              "at": "10/01 18:32"
+            },
+            {
+              "from": "them",
+              "text": "가훤이 편집실로",
+              "at": "10/01 18:37"
+            },
+            {
+              "from": "me",
+              "text": "넵",
+              "at": "10/01 18:37"
+            }
+          ]
+        },
+        {
+          "name": "윤 대리님",
+          "msgs": [
+            {
+              "from": "me",
+              "text": "소품 결제 결재 좀요",
+              "at": "08/07 15:02"
+            },
+            {
+              "from": "me",
+              "text": "제발",
+              "at": "08/07 15:02"
+            },
+            {
+              "from": "them",
+              "text": "작가님은요?",
+              "at": "08/07 15:07"
+            },
+            {
+              "from": "me",
+              "text": "제 옆에서 쿠팡 배송 바로 누르려고",
+              "at": "08/07 15:07"
+            },
+            {
+              "from": "me",
+              "text": "대기 중이요",
+              "at": "08/07 15:07"
+            },
+            {
+              "from": "them",
+              "text": "그래요",
+              "at": "08/07 15:19"
+            },
+            {
+              "from": "me",
+              "text": "그래요라고 하신 겁니다",
+              "at": "08/07 15:19"
+            },
+            {
+              "from": "me",
+              "text": "이거 결재예요",
+              "at": "08/07 15:19"
+            },
+            {
+              "from": "me",
+              "text": "시켰어요",
+              "at": "08/07 15:20"
+            },
+            {
+              "from": "them",
+              "text": "주문내역 확인",
+              "at": "08/07 15:21"
+            }
+          ]
+        }
+      ]
+    },
+    "kakaoTimed": [
+      {
+        "afterSec": 30,
+        "name": "하진이",
+        "msgs": [
+          "추우니까 얼른 와요",
+          "같이 가고 싶었는데ㅠㅠ"
+        ]
+      }
+    ],
+    "instaTimed": [
+      {
+        "afterSec": 60,
+        "user": "moonlight_hj07",
+        "name": "문라이트",
+        "msgs": [
+          "최커 아니고 현커 맞는 것 같은데?"
+        ]
+      },
+      {
+        "afterSec": 180,
+        "user": "1002hyeon",
+        "msgs": [
+          "가훤PD님, 오랜만이에요. 스타톡톡 천이현 기자입니다. 러브시그널3 관련해서 짧게 인터뷰하고 싶은데 시간 나시는 날 있을까요?"
+        ],
+        "reply": "이메일로 다시 연락드리겠습니다."
+      }
+    ]
+  },
 };
 const NOT_FOUND_MSG = '다시 확인해 주세요.';
 const LOADING_MS = 2000;      // 최적화 로딩 시간 (밀리초)
@@ -7503,6 +9799,7 @@ function submit(){
 let timedHandles = [];
 function startTimedTexts(cfg){
   timedHandles.forEach(clearTimeout); timedHandles = [];
+  (cfg.instaTimed || []).forEach(x => timedHandles.push(setTimeout(() => igReceive(x), x.afterSec * 1000)));   // instaTimed: 로그인 afterSec 초 뒤 인스타 DM 도착
   (cfg.kakaoTimed || []).forEach(x => timedHandles.push(setTimeout(() => {          // kakaoTimed: 로그인 afterSec 초 뒤 카톡 도착 (그 방의 gated 답장도 이때부터 시작)
     const t = kk.chats.find(y => y.name === x.name);
     if (!t) return;
@@ -7549,7 +9846,7 @@ function openHome(){
   paintDamage(cfg.screenDamage);
   unsavedTries = 0;
   document.querySelectorAll('#hgrid .appic').forEach(b => {          // apps.locked: ['couple'] 처럼 적으면 그 앱은 눌리지 않음
-    b.classList.toggle('dis', !b.dataset.touch || (CUR.locked || []).includes(b.dataset.app));
+    b.classList.toggle('dis', !b.dataset.touch || (CUR.locked || []).includes(b.dataset.app) || (b.dataset.app === 'instagram' && !CUR.instagram));
   });
   renderHomeWidgets(cfg);
   loadThreads(cfg);
@@ -7557,6 +9854,7 @@ function openHome(){
   loadLog(cfg);
   loadKakao(cfg);
   loadCamera(cfg);
+  loadInstagram(cfg);
   startTimedTexts(cfg);
   $('status').classList.remove('hidden');
   show('home');
@@ -7589,7 +9887,19 @@ KEYS.forEach(([n,l]) => {
   const b = document.createElement('button');
   b.className = 'key'; b.type = 'button';
   b.innerHTML = `<span class="n">${n}</span><span class="l">${l}</span>`;
-  b.addEventListener('click', () => addDigit(n));
+  let lpT = null, lpDone = false;
+  b.addEventListener('click', () => { if (lpDone){ lpDone = false; return; } addDigit(n); });
+  const sd = () => ((NAMES[userName] || {}).speedDial || {})[n];       // speedDial: { '1': '연락처 이름' } → 그 숫자를 꾹 누르면 전화
+  b.addEventListener('pointerdown', () => {
+    if (!sd()) return;
+    clearTimeout(lpT);
+    lpT = setTimeout(() => {
+      const c = contacts.find(x => x.name === sd());
+      if (c){ lpDone = true; digits = ''; renderNum(); startCall(c); }
+    }, 650);
+  });
+  ['pointerup','pointerleave','pointercancel'].forEach(ev => b.addEventListener(ev, () => clearTimeout(lpT)));
+  b.addEventListener('contextmenu', e => e.preventDefault());
   $('keys').appendChild(b);
 });
 
@@ -7751,10 +10061,12 @@ function pickReply(t, flat){
 let notifTimer = null, notifOpen = null;
 function notify(kind, title, text, open){
   const n = $('notif');
-  const icon = kind === 'kakao'
+  const icon = kind === 'insta'
+    ? '<svg viewBox="0 0 24 24" style="fill:none;stroke:#fff;stroke-width:2"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/></svg>'
+    : kind === 'kakao'
     ? '<svg viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.4 2 10.7c0 2.7 1.8 5.1 4.5 6.5l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1.1.1 1.7.1 5.5 0 10-3.4 10-7.8S17.5 3 12 3z"/></svg>'
     : '<svg viewBox="0 0 24 24"><path d="M12 3C6.5 3 2.5 6.6 2.5 11c0 2.5 1.4 4.7 3.6 6.1-.1 1.2-.7 2.4-1.6 3.2 2-.1 3.7-.8 4.8-1.8.9.2 1.8.3 2.7.3 5.5 0 9.5-3.6 9.5-7.8S17.5 3 12 3z"/></svg>';
-  n.innerHTML = `<span class="ni ${kind}">${icon}</span><div class="nb"><div class="nt"><span>${kind === 'kakao' ? '카카오톡' : '메시지'}</span><span>지금</span></div><div class="nn"></div><div class="nx"></div></div>`;
+  n.innerHTML = `<span class="ni ${kind}">${icon}</span><div class="nb"><div class="nt"><span>${kind === 'insta' ? '인스타그램' : kind === 'kakao' ? '카카오톡' : '메시지'}</span><span>지금</span></div><div class="nn"></div><div class="nx"></div></div>`;
   n.querySelector('.nn').textContent = title;
   n.querySelector('.nx').textContent = text;
   notifOpen = open;
@@ -8022,7 +10334,9 @@ function nextScript(c){
   return s;
 }
 
+let savedCount = NaN;
 function loadContacts(cfg){
+  savedCount = Number.isFinite(cfg.savedCount) ? cfg.savedCount : NaN;      // savedCount: '저장된 번호 N' 접힌 구역
   contacts = (cfg.contacts || []).map(c => ({
     name: c.name, number: c.number || '', favorite: !!c.favorite,
     calls: callAttempts(c.call), tries: 0, after: c.afterCall || null,
@@ -8050,11 +10364,20 @@ function renderContacts(){
     favs.forEach(c => box.appendChild(contactRow(c)));
   }
   const groups = {};
-  contacts.forEach(c => { const k = groupKey(c.name); (groups[k] = groups[k] || []).push(c); });
+  const others = Number.isFinite(savedCount) ? contacts.filter(c => !c.favorite) : contacts;
+  others.forEach(c => { const k = groupKey(c.name); (groups[k] = groups[k] || []).push(c); });
+  const holder = el('div');
   ORDER.filter(k => groups[k]).forEach(k => {
-    box.appendChild(el('div','c-sec',k));
-    groups[k].sort(byName).forEach(c => box.appendChild(contactRow(c)));
+    holder.appendChild(el('div','c-sec',k));
+    groups[k].sort(byName).forEach(c => holder.appendChild(contactRow(c)));
   });
+  if (Number.isFinite(savedCount)){              // '저장된 번호 N' 구역: 접힌 채로 시작
+    holder.hidden = true;
+    const sec = el('div','c-sec c-fold','저장된 번호 ' + savedCount), chev = el('span','k-chev','⌄'); sec.appendChild(chev);
+    sec.addEventListener('click', () => { holder.hidden = !holder.hidden; chev.textContent = holder.hidden ? '⌄' : '⌃'; });
+    box.appendChild(sec);
+  }
+  box.appendChild(holder);
 }
 
 function openContact(c){
@@ -8190,6 +10513,7 @@ function sortKo(arr){                                 // ㄱㄴㄷ순 (한글 �
 
 function loadKakao(cfg){
   const k = cfg.kakao || {};
+  kk.friendCount = Number.isFinite(k.friendCount) ? k.friendCount : NaN;
   kk.me = { name: (k.me && k.me.name) || userName, status: (k.me && k.me.status) || '', img: (k.me && k.me.img) || '' };
   kk.pay = Number.isFinite(k.pay) ? k.pay : 0;
   kk.friends = (k.friends || []).map(f => ({ name: f.name, status: f.status || '', img: f.img || '', favorite: !!f.favorite, hidden: !!f.hidden }));
@@ -8222,16 +10546,23 @@ function renderKakaoFriends(){
   box.appendChild(me);
 
   /* 즐겨찾기(favorite:true)는 맨 위 '즐겨찾기' 구역, 나머지는 '친구' 구역 (각각 ㄱㄴㄷ순) */
-  const addRows = list => sortKo(list).forEach(f => {
+  const addRows = (list, into) => sortKo(list).forEach(f => {
     const row = el('div','k-row k-fr');
     row.appendChild(kAv(f.name));
     row.appendChild(el('span','k-n', f.name));
     if (f.status) row.appendChild(el('span','k-st', f.status));
-    box.appendChild(row);
+    (into || box).appendChild(row);
   });
   const vis = kk.friends.filter(f => !f.hidden);           // hidden:true = 친구 목록엔 안 보이고 단톡 프로필 사진에만 쓰임
   const favs = vis.filter(f => f.favorite), rest = vis.filter(f => !f.favorite);
   if (favs.length){ box.appendChild(el('div','k-sec','즐겨찾기 ' + favs.length)); addRows(favs); }
+  if (Number.isFinite(kk.friendCount)){          // friendCount: '친구 N' 구역을 접은 채로 시작 (숫자는 표시용)
+    const sec = el('div','k-sec k-fold','친구 ' + kk.friendCount); const chev = el('span','k-chev','⌄'); sec.appendChild(chev); box.appendChild(sec);
+    const holder = el('div'); holder.hidden = true; box.appendChild(holder);
+    addRows(rest, holder);
+    sec.addEventListener('click', () => { holder.hidden = !holder.hidden; chev.textContent = holder.hidden ? '⌄' : '⌃'; });
+    return;
+  }
   box.appendChild(el('div','k-sec','친구 ' + rest.length));
   addRows(rest);
 }
@@ -8471,7 +10802,7 @@ const ICON_IMG = {         // 앱 아이콘 이미지. 다른 앱도 { 앱id: '�
 
 /* [앱 id, 이름, 눌리는 앱인지]  → 눌리지 않는 앱은 이미지만 보임 */
 const HOME_GRID = [
-  ['instagram','인스타그램', false], ['internet','인터넷', true], ['youtube','유튜브', true], ['gallery','갤러리', true],
+  ['instagram','인스타그램', true], ['internet','인터넷', true], ['youtube','유튜브', true], ['gallery','갤러리', true],
   ['karrot','당근마켓', false],     ['tetris','테트리스', false], ['bank','은행', false],     ['delivery','배달', false],
   ['couple','QNA', true],         ['maps','지도', true],        ['clock','시계', true],       ['settings','설정', true],
 ];
@@ -8693,13 +11024,15 @@ function openApp(id){
   genLight = !d.dark;
   $('genApp').classList.toggle('dark', !!d.dark);
   $('genApp').classList.toggle('pink', id === 'couple');
+  $('genApp').classList.toggle('ig', id === 'instagram');
+  igOpen = id === 'instagram';
   const box = $('gaBody');
   box.innerHTML = '';
   box.removeAttribute('style');
   d.render(box);
   show('genApp');
 }
-$('closeGen').addEventListener('click', () => { gClear(); destroyVideo(); show('home'); });
+$('closeGen').addEventListener('click', () => { gClear(); destroyVideo(); igOpen = false; show('home'); });
 
 /* ====================================================
    18. 인터넷 (검색 사이트 + 기사)
@@ -9195,8 +11528,12 @@ function renderSettings(box){
 }
 
 /* ---- 지도 (모양만) ---- */
+/* apps.places: ['집','붕어빵', ...] → 지도 아래 '저장된 장소' 목록 */
 function renderMaps(box){
   const mp = el('div','mp');
+  const pin = '<svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.800 7-13c0-3.900-3.100-7-7-7zm0 9.500A2.500 2.500 0 1 1 12 6.500a2.500 2.500 0 0 1 0 5z"/></svg>';
+  const pls = (CUR.places || []).filter(Boolean);
+  const placesHtml = pls.length ? '<h4 class="mp-ph">저장된 장소</h4>' + pls.map(n => '<p class="mp-pl"><i>' + pin + '</i><span>' + String(n).replace(/</g,'&lt;') + '</span><em>저장됨</em></p>').join('') : '';
   mp.innerHTML =
     '<svg viewBox="0 0 393 700" preserveAspectRatio="xMidYMid slice">' +
     '<rect width="393" height="700" fill="#ece8dc"/>' +
@@ -9204,11 +11541,285 @@ function renderMaps(box){
     '<path d="M0 520C90 480 150 560 250 520S350 440 393 470V700H0z" fill="#b9d8ee"/>' +
     '<path d="M0 240L393 180M120 0L190 700M300 0L250 520" stroke="#fff" stroke-width="12" fill="none"/>' +
     '<path d="M0 330L393 300M40 0L70 480" stroke="#fff" stroke-width="6" fill="none"/></svg>' +
-    '<div class="mp-t">위치 서비스가 꺼져 있음</div><div class="mp-s"><div>지도 검색</div></div>';
+    '<div class="mp-t">위치 서비스가 꺼져 있음</div><div class="mp-s"><div>지도 검색</div>' + placesHtml + '</div>';
   box.appendChild(mp);
 }
 
+/* ====================================================
+   20. 인스타그램 (피드 / 돋보기 / DM / 프로필)
+   ==================================================== */
+let ig = { cfg: {}, dms: [], tab: 'feed', dm: -1, seen: {}, ov: null };
+let igOpen = false, igBox = null;
+const IGI = {
+  home:   '<svg viewBox="0 0 24 24"><path d="M3.5 11L12 3.5l8.5 7.5v9a1 1 0 0 1-1 1H15v-6H9v6H4.5a1 1 0 0 1-1-1z"/></svg>',
+  search: '<svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>',
+  send:   '<svg viewBox="0 0 24 24"><path d="M21 3L3 10.5l7 3 3 7z"/><path d="M21 3L10 13.5"/></svg>',
+  heart:  '<svg viewBox="0 0 24 24"><path d="M12 20.5C5 15.5 3 12 3 8.8 3 6.4 4.8 4.5 7.2 4.5c1.9 0 3.6 1.1 4.8 3 1.2-1.9 2.9-3 4.8-3C19.2 4.5 21 6.4 21 8.8c0 3.200-2 6.700-9 11.700z"/></svg>',
+  cmt:    '<svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-3.4-6.8l3.4-.7-.9 3.500A8.4 8.4 0 0 1 20.5 12z"/></svg>',
+  rep:    '<svg viewBox="0 0 24 24"><path d="M17 3.500l3.500 3.500-3.500 3.500"/><path d="M4 11V9.500A2.500 2.500 0 0 1 6.500 7H20.500"/><path d="M7 20.500L3.500 17 7 13.500"/><path d="M20 13v1.500a2.500 2.500 0 0 1-2.500 2.500H3.500"/></svg>',
+  save:   '<svg viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-4.500-6 4.500z"/></svg>',
+  play:   '<svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg>',
+  user:   '<svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c.7-4.600 4-6.500 8-6.500s7.300 1.900 8 6.500z"/></svg>',
+};
+function igAv(img, size, init){
+  const a = el('span','ig-av');
+  a.style.width = a.style.height = size + 'px';
+  if (img) a.style.backgroundImage = `url("${String(img).replace(/"/g,'%22')}")`;
+  else if (init) {
+    a.textContent = String(init)[0]; a.style.fontSize = Math.round(size * .4) + 'px';
+    let h = 0; for (const ch of String(init) + String(size)) h = (h * 31 + ch.charCodeAt(0)) % 997;
+    a.style.background = `hsl(${(h * 53) % 360},50%,72%)`; a.style.color = '#fff'; a.style.fontWeight = '700';
+  }
+  else a.innerHTML = IGI.user;
+  return a;
+}
+function loadInstagram(cfg){
+  const a = (cfg.apps || {}).instagram || {};
+  ig = { cfg: a, tab: 'feed', dm: -1, seen: {}, ov: null, dms: (a.dms || []).map(d => ({
+    user: d.user, name: d.name || d.user, img: d.img || (((a.stories || []).find(z => z.user === d.user) || {}).thumb) || '',
+    reply: d.reply || null,
+    msgs: d.msgs.map(m => ({ from: m.from, text: m.text, story: !!m.story, ts: new Date(Date.now() - (m.agoMin || 0) * 60000), read: !m.unread }))
+  })) };
+  igBadge();
+}
+const igUnread = () => ig.dms.filter(d => d.msgs.some(m => m.from === 'them' && !m.read)).length;   // 안 읽은 대화 수
+function igBadge(){
+  const w = document.querySelector('#hgrid [data-app="instagram"]');
+  if (!w) return;
+  const hi = w.parentNode; let b = hi.querySelector('.hbadge');
+  if (!b){ b = el('span','hbadge'); hi.appendChild(b); }
+  const n = igUnread(); b.textContent = n; b.hidden = n === 0;
+}
+function igReceive(x){                                 // instaTimed: 로그인 afterSec 초 뒤 DM 도착
+  let d = ig.dms.find(y => y.user === x.user);
+  if (!d){ const st0 = ((ig.cfg.stories || []).find(z => z.user === x.user)) || {};
+    d = { user: x.user, name: x.name || x.user, img: x.img || st0.thumb || '', reply: x.reply || null, msgs: [] }; ig.dms.push(d); }
+  x.msgs.forEach((t, i) => setTimeout(() => {
+    const viewing = igOpen && ig.tab === 'dm' && ig.dm === ig.dms.indexOf(d);
+    d.msgs.push({ from: 'them', text: t, ts: new Date(), read: viewing });
+    igBadge();
+    if (igOpen && ig.tab === 'dm') igPaint();
+    if (!viewing) notify('insta', d.name, t, () => { openApp('instagram'); ig.tab = 'dm'; ig.dm = ig.dms.indexOf(d); d.msgs.forEach(m => m.read = true); igBadge(); igPaint(); });
+  }, i * 1200));
+}
+
+const IG_STORY_MS = 9000;          // 스토리 한 장 자동 넘김 시간 (ms)
+function igPaint(){
+  clearTimeout(ig.stTimer);
+  const box = igBox; if (!box) return;
+  box.innerHTML = '';
+  const a = ig.cfg, me = a.me || {};
+  const hd = (left, right) => { const h = el('div','ig-hd'); h.appendChild(left); if (right) h.appendChild(right); box.appendChild(h); };
+  const svgs = (...k) => { const d = el('div','ig-ic'); k.forEach(x => d.insertAdjacentHTML('beforeend', IGI[x])); return d; };
+  const sc = () => { const s = el('div','ga-scroll'); box.appendChild(s); return s; };
+
+  if (ig.tab === 'feed'){
+    hd(el('div','ig-logo','Instagram'), svgs('heart','send'));
+    const s = sc();
+    const row = el('div','ig-stories');
+    const mine = el('button','ig-st'); mine.type = 'button';
+    const hasMy = !!me.story;
+    const mr = el('span','ig-ring' + (hasMy ? (ig.seenMe ? ' seen' : '') : ' me')); mr.appendChild(igAv(me.img, hasMy ? 60 : 66, '')); if (!hasMy) mr.appendChild(el('span','ig-plus','+'));
+    mine.appendChild(mr); mine.appendChild(el('span','','내 스토리')); row.appendChild(mine);
+    if (hasMy) mine.addEventListener('click', () => { ig.seenMe = true; ig.ov = { type: 'story', i: -1 }; igPaint(); });
+    (a.stories || []).forEach((st, i) => {
+      const b = el('button','ig-st'); b.type = 'button';
+      const r = el('span','ig-ring' + (ig.seen[i] ? ' seen' : '')); r.appendChild(igAv(st.thumb || st.img, 60, ''));
+      b.appendChild(r); b.appendChild(el('span','',st.user));
+      b.addEventListener('click', () => { ig.seen[i] = true; ig.ov = { type: 'story', i }; igPaint(); });
+      row.appendChild(b);
+    });
+    s.appendChild(row);
+    const feed = (a.feed && a.feed.length) ? a.feed : (a.stories || []).slice(0, 3).map(st => ({ user: st.user }));   // 게시글이 없으면 빈 틀
+    feed.forEach(p => {
+      const d = el('div','ig-post');
+      const stu = (a.stories || []).find(z => z.user === p.user) || {};
+      const ph = el('div','ig-ph'); ph.appendChild(igAv(p.avatar || stu.thumb, 32, '')); ph.appendChild(el('b','',p.user)); d.appendChild(ph);
+      if ((p.imgs && p.imgs.length) || p.caption){
+        const pimgs = (p.imgs && p.imgs.length) ? p.imgs : [''];
+        const car = el('div','ig-car'); pimgs.forEach(u => { const c = el('div'); c.style.aspectRatio = '1 / ' + (p.ratio || 1); if (u) c.style.backgroundImage = `url("${u}")`; car.appendChild(c); }); d.appendChild(car);
+        const dots = el('div','ig-dots'); pimgs.forEach(() => dots.appendChild(el('i'))); d.appendChild(dots);
+        const setDot = () => { const k = Math.round(car.scrollLeft / (car.clientWidth || 1)); [...dots.children].forEach((x, j) => { x.className = j === k ? 'on' : (Math.abs(j - k) > 2 ? 'sm' : ''); }); };
+        car.addEventListener('scroll', setDot); setDot();
+        const ac = el('div','ig-pact');
+        ac.insertAdjacentHTML('beforeend', IGI.heart);
+        const hs = ac.lastChild; if (p.liked) hs.classList.add('on');
+        hs.style.cursor = 'pointer'; hs.addEventListener('click', () => hs.classList.toggle('on'));
+        const cm = el('span'); cm.innerHTML = IGI.cmt + '<span>' + p.comments + '</span>'; ac.appendChild(cm);
+        ac.insertAdjacentHTML('beforeend', IGI.rep); { const sn = el('span'); sn.innerHTML = IGI.send + (p.shares ? '<span>' + p.shares + '</span>' : ''); ac.appendChild(sn); }
+        ac.insertAdjacentHTML('beforeend', IGI.save); ac.lastChild.setAttribute('class','r');
+        d.appendChild(ac);
+        const lb = el('div','ig-pt'); lb.innerHTML = 'Liked by <b>' + p.likedBy + '</b> and others'; d.appendChild(lb);
+        const cp = el('div','ig-pt'); cp.innerHTML = '<b>' + p.user + '</b> ' + p.caption; d.appendChild(cp);
+        d.appendChild(el('div','ig-pd',p.date));
+      } else {
+        const im = el('div','ig-img'); d.appendChild(im);
+        const ac = el('div','ig-act'); ['heart','cmt','send'].forEach(k => ac.insertAdjacentHTML('beforeend', IGI[k])); ac.insertAdjacentHTML('beforeend', IGI.save); ac.lastChild.setAttribute('class','r'); d.appendChild(ac);
+      }
+      s.appendChild(d);
+    });
+  }
+  else if (ig.tab === 'search'){
+    const bar = el('div','ig-sb'); bar.innerHTML = IGI.search + '<span>검색</span>';
+    box.appendChild(el('div','',''));
+    box.appendChild(bar);
+    const s = sc(), g = el('div','ig-grid');
+    (a.explore || []).forEach((x, i) => {                 // explore 항목: 링크 문자열 또는 { url:'링크', img:'썸네일 이미지' }
+      const u = typeof x === 'string' ? x : x.url, im = typeof x === 'object' ? x.img : '';
+      const t = el('button','ig-tile t' + (i % 3 + 1)); t.type = 'button';
+      if (im) t.style.backgroundImage = `url("${String(im).replace(/"/g,'%22')}")`;
+      if (/\/reel\//.test(u)) t.insertAdjacentHTML('beforeend', IGI.play);
+      t.addEventListener('click', () => { ig.ov = { type: 'post', url: u }; igPaint(); });
+      g.appendChild(t);
+    });
+    s.appendChild(g);
+  }
+  else if (ig.tab === 'dm'){
+    if (ig.dm >= 0){
+      const d = ig.dms[ig.dm];
+      d.msgs.forEach(m => m.read = true); igBadge();
+      const th = el('div','ig-th');
+      const h = el('div','ig-thh');
+      const bk = el('button','ig-back','‹'); bk.type = 'button'; bk.addEventListener('click', () => { ig.dm = -1; igPaint(); });
+      h.appendChild(bk); h.appendChild(igAv(d.img, 32, d.name));
+      const nm = el('div',''); nm.appendChild(el('b','',d.name)); nm.appendChild(el('span','u',d.user)); h.appendChild(nm);
+      th.appendChild(h);
+      const ms = el('div','ig-msgs');
+      d.msgs.forEach(m => {
+        if (m.story){                       // 스토리 답장: 안내 문구 + 회색 카드
+          ms.appendChild(el('div','ig-sl','You replied to their story'));
+          const sc = el('div','ig-scard'); sc.appendChild(el('span','','Story unavailable')); sc.appendChild(el('i')); ms.appendChild(sc);
+        }
+        ms.appendChild(el('div','ig-b ' + m.from, m.text));
+      });
+      th.appendChild(ms);
+      const inn = el('div','ig-in'); const inp = el('input'); inp.placeholder = '메시지 입력...'; inp.autocomplete = 'off';
+      const sb = el('button','','보내기'); sb.type = 'button';
+      const send = () => { const t = inp.value.trim(); if (!t) return; d.msgs.push({ from: 'me', text: t, ts: new Date(), read: true }); inp.value = ''; ms.appendChild(el('div','ig-b me', t)); ms.scrollTop = ms.scrollHeight;
+        if (d.reply && !d.replied){            // reply: 내가 처음 보낸 메시지에만 답장 (이후엔 답 없음)
+          d.replied = true;
+          genTimers.push(setTimeout(() => {
+            const rs = [].concat(d.reply);
+            rs.forEach((rt, k) => genTimers.push(setTimeout(() => {
+              d.msgs.push({ from: 'them', text: rt, ts: new Date(), read: true });
+              if (ig.tab === 'dm' && ig.dm === ig.dms.indexOf(d) && ms.isConnected){ ms.appendChild(el('div','ig-b them', rt)); ms.scrollTop = ms.scrollHeight; }
+            }, k * 1100)));
+          }, 1500));
+        } };
+      sb.addEventListener('click', send); inp.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) send(); });
+      inn.appendChild(inp); inn.appendChild(sb); th.appendChild(inn); box.appendChild(th);
+      ms.scrollTop = ms.scrollHeight;
+    } else {
+      hd(el('h2','',me.user || ''), svgs('cmt'));
+      const s = sc();
+      s.appendChild(el('div','ig-sec','메시지'));
+      if (!ig.dms.length) s.appendChild(gEmpty('메시지 없음'));
+      ig.dms.slice().sort((x, y) => y.msgs[y.msgs.length-1].ts - x.msgs[x.msgs.length-1].ts).forEach(d => {
+        const last = d.msgs[d.msgs.length - 1], un = d.msgs.some(m => m.from === 'them' && !m.read);
+        const r = el('button','ig-dm' + (un ? ' un' : '')); r.type = 'button';
+        r.appendChild(igAv(d.img, 56, d.name));
+        const t = el('div','t'); t.appendChild(el('div','n',d.name)); t.appendChild(el('div','p', (last.from === 'me' ? '나: ' : '') + last.text)); r.appendChild(t);
+        if (un) r.appendChild(el('span','dot'));
+        r.addEventListener('click', () => { ig.dm = ig.dms.indexOf(d); igPaint(); });
+        s.appendChild(r);
+      });
+    }
+  }
+  else if (ig.tab === 'me'){
+    hd(el('h2','',me.user || ''), svgs('cmt'));
+    const s = sc(), pf = el('div','ig-pf');
+    const top = el('div','top'); top.appendChild(igAv(me.img, 84, (me.name || '')[0]));
+    const st = el('div','ig-stat');
+    [[me.posts, '게시물'], [me.followers, '팔로워'], [me.following, '팔로잉']].forEach(([n, l]) => { const c = el('div',''); c.appendChild(el('b','',String(n))); c.appendChild(el('span','',l)); st.appendChild(c); });
+    top.appendChild(st); pf.appendChild(top);
+    pf.appendChild(el('div','nm',me.name || '')); if (me.bio) pf.appendChild(el('div','bio',me.bio));
+    const bt = el('div','btns'); ['프로필 편집','프로필 공유'].forEach(t => bt.appendChild(el('span','',t))); pf.appendChild(bt);
+    s.appendChild(pf);
+    const g = el('div','ig-grid');
+    for (let i = 0; i < (me.posts || 0); i++){
+      const pp = (a.postList || [])[i];
+      const t = el(pp ? 'button' : 'div','ig-tile t' + (i % 3 + 1)); const im = pp ? (pp.imgs || [])[0] : (me.postImgs || [])[i]; if (im) t.style.backgroundImage = `url("${im}")`;
+      if (pp){ t.classList.add('full'); t.type = 'button'; t.addEventListener('click', () => { ig.ov = { type: 'mypost', i }; igPaint(); }); }
+      g.appendChild(t);
+    }
+    s.appendChild(g);
+  }
+
+  const tb = el('div','ig-tabbar');
+  [['feed', IGI.home], ['search', IGI.search], ['dm', IGI.send], ['me', null]].forEach(([id, svg]) => {
+    const b = el('button','ig-tb' + (ig.tab === id ? ' on' : '')); b.type = 'button';
+    if (svg) b.innerHTML = svg; else b.appendChild(igAv(me.img, 26, ''));
+    if (id === 'dm'){ const n = igUnread(); const i = el('i','',String(n)); i.hidden = n === 0; b.appendChild(i); }
+    b.addEventListener('click', () => { ig.tab = id; ig.dm = -1; ig.ov = null; igPaint(); });
+    tb.appendChild(b);
+  });
+  box.appendChild(tb);
+
+  /* 겹쳐 보이는 화면: 스토리 / 돋보기 게시물 */
+  if (ig.ov && ig.ov.type === 'story'){
+    const sts = a.stories || [], st = ig.ov.i < 0 ? { user: me.user, thumb: me.img, img: me.story } : sts[ig.ov.i];
+    const ov = el('div','ig-ov st');
+    const bars = el('div','ig-bars'); { const bi = el('i'); bi.innerHTML = '<b></b>'; bars.appendChild(bi); }     // 한 사람당 줄 하나
+    ov.appendChild(bars);
+    const h = el('div','ig-sth'); h.appendChild(igAv(st.thumb || st.img, 34, '')); h.appendChild(el('b','',st.user)); if (st.repost) h.appendChild(el('span','ig-rp','↻ 리포스트'));
+    const x = el('button','x','✕'); x.type = 'button'; x.addEventListener('click', e => { e.stopPropagation(); ig.ov = null; igPaint(); }); h.appendChild(x);
+    ov.appendChild(h);
+    const bd = el('div','ig-stbody'); if (st.img) bd.style.backgroundImage = `url("${st.img}")`; ov.appendChild(bd);
+    if (st.repostOf){          // 다른 사람 스토리를 리그램한 모양: 흐린 배경 + 가운데 카드
+      const src = sts.find(z => z.user === st.repostOf) || {};
+      bd.style.background = '#2a2522'; bd.classList.add('rg');
+      const bg = el('div','ig-rgbg'); if (src.img) bg.style.backgroundImage = `url("${src.img}")`; bd.appendChild(bg);
+      const card = el('div','ig-rgcard'); if (src.img) card.style.backgroundImage = `url("${src.img}")`;
+      const top = el('div','ig-rgtop'); top.appendChild(igAv(src.thumb || src.img, 22, '')); top.appendChild(el('span','',st.repostOf)); card.appendChild(top);
+      bd.appendChild(card);
+    }
+    const next = () => { if (ig.ov.i < sts.length - 1){ ig.seen[ig.ov.i + 1] = true; ig.ov = { type: 'story', i: ig.ov.i + 1 }; } else ig.ov = null; igPaint(); };
+    bd.addEventListener('click', next);
+    clearTimeout(ig.stTimer); ig.stTimer = setTimeout(() => { if (ig.ov && ig.ov.type === 'story') next(); }, IG_STORY_MS); genTimers.push(ig.stTimer);
+    box.appendChild(ov);
+  }
+  if (ig.ov && ig.ov.type === 'mypost'){
+    const pp = (a.postList || [])[ig.ov.i];
+    const ov = el('div','ig-ov'), h = el('div','ig-ovh');
+    const bk = el('button','ig-back','‹'); bk.type = 'button'; bk.addEventListener('click', () => { ig.ov = null; igPaint(); });
+    h.appendChild(bk); h.appendChild(el('b','','게시물')); ov.appendChild(h);
+    const sv = el('div','ig-pvs');
+    const ph = el('div','ig-ph'); ph.appendChild(igAv(me.img, 32, (me.name || '')[0])); ph.appendChild(el('b','',me.user || '')); sv.appendChild(ph);
+    const ppimgs = (pp.imgs && pp.imgs.length) ? pp.imgs : [''];
+    const car = el('div','ig-car'); ppimgs.forEach(u => { const c = el('div'); c.style.aspectRatio = '1 / ' + (pp.ratio || 1); if (u) c.style.backgroundImage = `url("${u}")`; car.appendChild(c); }); sv.appendChild(car);
+    const dots = el('div','ig-dots'); ppimgs.forEach(() => dots.appendChild(el('i'))); sv.appendChild(dots);
+    const setDot = () => { const k = Math.round(car.scrollLeft / (car.clientWidth || 1)); [...dots.children].forEach((d, j) => { d.className = j === k ? 'on' : (Math.abs(j - k) > 2 ? 'sm' : ''); }); };
+    car.addEventListener('scroll', setDot); setDot();
+    const ac = el('div','ig-pact');
+    ac.insertAdjacentHTML('beforeend', IGI.heart);
+    const cm = el('span'); cm.innerHTML = IGI.cmt + '<span>' + pp.comments + '</span>'; ac.appendChild(cm);
+    ac.insertAdjacentHTML('beforeend', IGI.rep); { const sn = el('span'); sn.innerHTML = IGI.send + (pp.shares ? '<span>' + pp.shares + '</span>' : ''); ac.appendChild(sn); }
+    ac.insertAdjacentHTML('beforeend', IGI.save); ac.lastChild.setAttribute('class','r');
+    sv.appendChild(ac);
+    const lb = el('div','ig-pt'); lb.innerHTML = 'Liked by <b>' + pp.likedBy + '</b> and others'; sv.appendChild(lb);
+    const cp = el('div','ig-pt'); cp.innerHTML = '<b>' + (me.user || '') + '</b> ' + pp.caption; sv.appendChild(cp);
+    sv.appendChild(el('div','ig-pd',pp.date));
+    ov.appendChild(sv); box.appendChild(ov);
+  }
+  if (ig.ov && ig.ov.type === 'post'){
+    const ov = el('div','ig-ov'), h = el('div','ig-ovh');
+    const bk = el('button','ig-back','‹'); bk.type = 'button'; bk.addEventListener('click', () => { ig.ov = null; igPaint(); });
+    h.appendChild(bk); h.appendChild(el('b','','게시물')); ov.appendChild(h);
+    const u = ig.ov.url.split('?')[0].replace(/\/?$/, '/') + 'embed/';
+    const f = el('iframe'); f.src = u; f.setAttribute('allowtransparency','true'); f.setAttribute('scrolling','yes'); ov.appendChild(f);
+    const lk = el('a','lnk','Instagram에서 보기'); lk.href = ig.ov.url; lk.target = '_blank'; lk.rel = 'noopener noreferrer'; ov.appendChild(lk);
+    box.appendChild(ov);
+  }
+}
+function renderInstagram(box){
+  igOpen = true; igBox = box;
+  $('genApp').classList.add('ig');
+  igPaint();
+}
+
+
 const APP_DEFS = {
+  instagram:{ render: renderInstagram },
   internet: { render: renderInternet },
   youtube:  { render: renderYoutube },
   gallery:  { render: renderGallery },
