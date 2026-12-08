@@ -732,6 +732,33 @@ button.sw{cursor:pointer}
 .mp-s .mp-pl i{flex:none;width:30px;height:30px;border-radius:50%;background:#ff3b30;display:flex;align-items:center;justify-content:center}
 .mp-s .mp-pl i svg{position:static;width:16px;height:16px;fill:#fff}
 .mp-s .mp-pl em{margin-left:auto;font-style:normal;font-size:13px;color:#8a8a8e}
+
+/* ---- SETLOG (일상 공유 앱) ---- */
+.sl{height:100%;display:flex;flex-direction:column;padding:0 10px 34px;background:#000;color:#fff;position:relative}
+.sl-hd{display:flex;align-items:center;justify-content:space-between;padding:4px 2px 6px;flex:none}
+.sl-hd button{width:38px;height:38px;border-radius:50%;border:0;background:#1c1c1e;color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.sl-hd svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sl-room{background:#1c1c1e;border-radius:20px;padding:9px 16px;font-weight:700;font-size:15px;display:flex;align-items:center;gap:6px}
+.sl-room svg{width:14px;height:14px}
+.sl-ri{display:flex;gap:8px}
+.sl-pips{display:flex;justify-content:center;gap:7px;padding:4px 0 8px;flex:none}
+.sl-pips i{width:7px;height:7px;border-radius:50%;background:#555;cursor:pointer;display:block;transition:all .15s}
+.sl-pips i.on{width:11px;height:11px;margin-top:-2px;background:#d946ef;box-shadow:0 0 0 2px rgba(217,70,239,.35)}
+.sl-pips i.past{background:#b45bd0}
+.sl-stack{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px;touch-action:pan-y;user-select:none}
+.sl-card{flex:1;min-height:0;border-radius:18px;position:relative;overflow:hidden;background-size:cover;background-position:center}
+.sl-card::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.18),rgba(0,0,0,.28))}
+.sl-who{position:absolute;left:10px;top:10px;display:flex;align-items:center;gap:7px;background:rgba(0,0,0,.28);border-radius:16px;padding:3px 10px 3px 3px;font-size:13px;font-weight:600;z-index:2}
+.sl-av{width:24px;height:24px;border-radius:50%;background:#d946ef center/cover no-repeat;display:block;flex:none;border:1.5px solid #fff}
+.sl-mid{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;z-index:2;padding:0 40px;text-shadow:0 1px 6px rgba(0,0,0,.45)}
+.sl-mid b{display:block;font-size:30px;letter-spacing:.5px;font-weight:800}
+.sl-mid span{display:block;font-size:15px;margin-top:2px;font-weight:600}
+.sl-side{position:absolute;right:10px;bottom:12px;display:flex;flex-direction:column;gap:14px;z-index:3}
+.sl-side svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;cursor:pointer;filter:drop-shadow(0 1px 3px rgba(0,0,0,.5))}
+.sl-side svg.on{fill:#ff3b5c;stroke:#ff3b5c}
+.sl-cm{position:absolute;left:10px;bottom:10px;display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.92);color:#111;border-radius:16px;padding:3px 12px 3px 3px;font-size:12.5px;font-weight:600;max-width:75%;z-index:3;opacity:0;transform:translateY(10px) scale(.96);transition:all .35s}
+.sl-cm.on{opacity:1;transform:none}
+
 /* ---- 인스타그램 ---- */
 #notif .ni.insta{background:linear-gradient(45deg,#fdc468,#f56040,#c13584,#5851db)}
 #genApp.ig{--acc:#0095f6;--gcard:#efefef}
@@ -7741,6 +7768,132 @@ const NAMES = {
           "on": true
         }
       ],
+      "setlog": {
+        "room": "🐟",
+        "me": {
+          "name": "안가훤",
+          "img": "images/anhoon_kk_me.jpg"
+        },
+        "partner": {
+          "name": "백하진",
+          "img": "images/anhoon_kk_hj.jpg"
+        },
+        "posts": [
+          {
+            "time": "00:00",
+            "me": {
+              "text": "잠이 안 오네"
+            },
+            "partner": {
+              "text": "자야 되는데 ㅠ"
+            }
+          },
+          {
+            "time": "02:00",
+            "me": {
+              "text": "아직도 편집 중"
+            },
+            "partner": {
+              "text": "형 아직 안 자요?"
+            }
+          },
+          {
+            "time": "04:00",
+            "me": {
+              "text": "새벽 공기"
+            },
+            "partner": {
+              "text": "깼다…"
+            }
+          },
+          {
+            "time": "06:00",
+            "me": {
+              "text": "일어났다 (아님)"
+            },
+            "partner": {
+              "text": "굿모닝!"
+            }
+          },
+          {
+            "time": "08:00",
+            "me": {
+              "text": "출근길",
+              "comment": "형 일찍 일어났네요?"
+            },
+            "partner": {
+              "text": "아침 먹는 중",
+              "comment": "밥은 먹고 다녀"
+            }
+          },
+          {
+            "time": "10:00",
+            "me": {
+              "text": "회의 3개째"
+            },
+            "partner": {
+              "text": "촬영 대기 중"
+            }
+          },
+          {
+            "time": "12:00",
+            "me": {
+              "text": "점심 뭐 먹지"
+            },
+            "partner": {
+              "text": "붕어빵 발견!!",
+              "comment": "나도 먹고 싶다"
+            }
+          },
+          {
+            "time": "14:00",
+            "me": {
+              "text": "커피 수혈 중"
+            },
+            "partner": {
+              "text": "졸려요"
+            }
+          },
+          {
+            "time": "16:00",
+            "me": {
+              "text": "방송 반응 보는 중"
+            },
+            "partner": {
+              "text": "형 방송 봤어요"
+            }
+          },
+          {
+            "time": "18:00",
+            "me": {
+              "text": "퇴근 각",
+              "comment": "하진이 퇴근 축하"
+            },
+            "partner": {
+              "text": "퇴근!!!"
+            }
+          },
+          {
+            "time": "20:00",
+            "me": {
+              "text": "집 가는 길"
+            },
+            "partner": {
+              "text": "저녁 뭐 먹지"
+            }
+          },
+          {
+            "time": "22:00",
+            "me": {
+              "text": "오늘도 수고했다",
+              "comment": "내일 봐요"
+            },
+            "partner": {
+              "text": "잘 자요 형"
+            }
+          }
+        ]
+      },
       "instagram": {
         "me": {
           "user": "S2S2__x_x",
@@ -8863,7 +9016,7 @@ const NAMES = {
           {
             "from": "them",
             "text": "잘 잤어요? 난 가훤 씨 때문에 못 잤는데.",
-            "at": "11/28 09:05"
+            "at": "11/26 21:32"
           },
           {
             "from": "me",
@@ -9229,12 +9382,14 @@ const NAMES = {
             {
               "from": "them",
               "text": "[WEB발신][카드 승인] TNN 구독 12,400원 자동결제",
-              "at": "11/24 00:03"
+              "at": "11/24 00:03",
+              "unread": true
             },
             {
               "from": "them",
               "text": "[WEB발신][카드 승인] 달 베이커리 49,800원 자동결제",
-              "at": "11/26 13:16"
+              "at": "11/26 13:16",
+              "unread": true
             }
           ]
         },
@@ -9244,7 +9399,8 @@ const NAMES = {
             {
               "from": "them",
               "text": "[WEB발신](광고) [캡슐 커피] 단 7일! 전 캡슐 커피 특별 할인 - 쌀쌀한 11월을 좋아하는 커피 캡슐과 함께 따뜻하게 보내 보세요 무료 수신 거부: 123-1234",
-              "at": "11/24 17:30"
+              "at": "11/24 17:30",
+              "unread": true
             }
           ]
         }
@@ -10821,7 +10977,7 @@ function openHome(){
   paintDamage(cfg.screenDamage);
   unsavedTries = 0;
   document.querySelectorAll('#hgrid .appic').forEach(b => {          // apps.locked: ['couple'] 처럼 적으면 그 앱은 눌리지 않음
-    b.classList.toggle('dis', !b.dataset.touch || (CUR.locked || []).includes(b.dataset.app) || (b.dataset.app === 'instagram' && !CUR.instagram));
+    b.classList.toggle('dis', !b.dataset.touch || (CUR.locked || []).includes(b.dataset.app) || (b.dataset.app === 'instagram' && !CUR.instagram) || (b.dataset.app === 'tetris' && !CUR.setlog));
   });
   renderHomeWidgets(cfg);
   loadThreads(cfg);
@@ -11779,7 +11935,7 @@ const ICON_IMG = {         // 앱 아이콘 이미지. 다른 앱도 { 앱id: '�
 /* [앱 id, 이름, 눌리는 앱인지]  → 눌리지 않는 앱은 이미지만 보임 */
 const HOME_GRID = [
   ['instagram','인스타그램', true], ['internet','인터넷', true], ['youtube','유튜브', true], ['gallery','갤러리', true],
-  ['karrot','당근마켓', false],     ['tetris','테트리스', false], ['bank','은행', false],     ['delivery','배달', false],
+  ['karrot','당근마켓', false],     ['tetris','테트리스', true], ['bank','은행', false],     ['delivery','배달', false],
   ['couple','QNA', true],         ['maps','지도', true],        ['clock','시계', true],       ['settings','설정', true],
 ];
 
@@ -12819,7 +12975,68 @@ function renderInstagram(box){
 }
 
 
+/* ---- SETLOG (일상 공유 앱, 안가훤 설정의 apps.setlog 로 켜짐) ---- */
+function renderSetlog(box){
+  const cfg = CUR.setlog || {}, posts = cfg.posts || [];
+  const P = { me: cfg.me || { name: '' }, hj: cfg.partner || { name: '' } };
+  const SK = {
+    back: '<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>',
+    chev: '<svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>',
+    share: '<svg viewBox="0 0 24 24"><path d="M12 15V4M8 8l4-4 4 4"/><path d="M5 12v7h14v-7"/></svg>',
+    chat: '<svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>',
+    reply: '<svg viewBox="0 0 24 24"><path d="M10 7L4 12l6 5"/><path d="M4 12h9a7 7 0 0 1 7 7"/></svg>',
+    heart: '<svg viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.4-7 10-7 10z"/></svg>',
+  };
+  const GR = [['#10152e','#2a2f5e'],['#16122b','#3b2a63'],['#1d2a4a','#3e5a8a'],['#4a5a7a','#e3a0a0'],['#7aa7d9','#d9ecff'],['#6fb0a0','#d9f0d0'],
+              ['#e8c070','#fff1c2'],['#d9a070','#ffe0b8'],['#c98a6a','#f2c0a0'],['#e0728a','#ffb27a'],['#5a3b7a','#d9708a'],['#1b1f45','#4a3a82']];
+  let k = 0;
+  const root = el('div','sl'); box.appendChild(root);
+  const mk = (tag, cls, html) => { const e = el(tag, cls); if (html != null) e.innerHTML = html; return e; };
+  const av = (u, size) => { const a = el('span','sl-av'); if (u) a.style.backgroundImage = `url("${String(u).replace(/"/g,'%22')}")`; return a; };
+  function paint(){
+    gClear(); root.innerHTML = '';
+    const hd = el('div','sl-hd');
+    const bk = mk('button','',SK.back); bk.type = 'button'; bk.addEventListener('click', () => $('closeGen').click()); hd.appendChild(bk);
+    hd.appendChild(mk('div','sl-room', (cfg.room || '') + SK.chev));
+    const ri = el('div','sl-ri'); [SK.share, SK.chat].forEach(h => { const b = mk('button','',h); b.type = 'button'; ri.appendChild(b); }); hd.appendChild(ri);
+    root.appendChild(hd);
+    const pips = el('div','sl-pips');
+    posts.forEach((p, j) => { const d = el('i', j === k ? 'on' : (j < k ? 'past' : '')); d.addEventListener('click', () => { k = j; paint(); }); pips.appendChild(d); });
+    root.appendChild(pips);
+    const p = posts[k] || {}, stack = el('div','sl-stack');
+    [['me', p.me || {}], ['hj', p.partner || {}]].forEach(([who, c], r) => {
+      const card = el('div','sl-card'), u = who === 'me' ? P.me : P.hj, o = who === 'me' ? P.hj : P.me;
+      const g = GR[(k + r * 5) % GR.length];
+      card.style.backgroundImage = c.img ? `url("${String(c.img).replace(/"/g,'%22')}")` : `linear-gradient(160deg,${g[0]},${g[1]})`;
+      const wh = el('div','sl-who'); wh.appendChild(av(u.img)); wh.appendChild(el('span','',u.name || '')); card.appendChild(wh);
+      const mid = el('div','sl-mid'); mid.appendChild(el('b','',p.time || '')); if (c.text) mid.appendChild(el('span','',c.text)); card.appendChild(mid);
+      const sd = el('div','sl-side');
+      sd.insertAdjacentHTML('beforeend', SK.reply); sd.insertAdjacentHTML('beforeend', SK.heart);
+      sd.lastChild.addEventListener('click', e => { e.stopPropagation(); e.currentTarget.classList.toggle('on'); });
+      sd.firstChild.addEventListener('click', e => e.stopPropagation());
+      card.appendChild(sd);
+      if (c.comment){                                      // comment: 이 칸에만 댓글이 메시지 알림처럼 떠오름
+        const cm = el('div','sl-cm'); cm.appendChild(av(o.img)); cm.appendChild(el('span','',c.comment)); card.appendChild(cm);
+        gLater(() => cm.classList.add('on'), 700 + r * 500);
+      }
+      stack.appendChild(card);
+    });
+    const go = d => { const n = Math.max(0, Math.min(posts.length - 1, k + d)); if (n !== k){ k = n; paint(); } };
+    let x0 = null;
+    stack.addEventListener('pointerdown', e => { x0 = e.clientX; });
+    stack.addEventListener('pointerup', e => {
+      if (x0 == null) return; const dx = e.clientX - x0; x0 = null;
+      if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1);
+      else { const r = stack.getBoundingClientRect(); go(e.clientX - r.left < r.width / 3 ? -1 : 1); }   // 왼쪽 1/3 = 이전, 나머지 = 다음
+    });
+    root.appendChild(stack);
+  }
+  paint();
+}
+
+
 const APP_DEFS = {
+  tetris:   { dark: true, render: renderSetlog },
   instagram:{ render: renderInstagram },
   internet: { render: renderInternet },
   youtube:  { render: renderYoutube },
