@@ -7640,7 +7640,8 @@ const NAMES = {
           "poster": "images/anhoon_video.jpg",
           "title": "러브시그널3 하이라이트",
           "channel": "가훤하진",
-          "length": "0:52"
+          "length": "0:52",
+          "progress": 1
         },
         {
           "url": "https://youtu.be/jygYVkrwFd0?si=H5H-4ysBKkYIb1Y7",
@@ -7752,8 +7753,8 @@ const NAMES = {
           },
           {
             "user": "error1occur22",
-            "thumb": "",
-            "img": ""
+            "thumb": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22120%22%20height%3D%22120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%23d9d9de%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2246%22%20r%3D%2220%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M22%20112c3-26%2020-38%2038-38s35%2012%2038%2038z%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E",
+            "img": "images/anhoon_ig9.jpg"
           },
           {
             "user": "forever__gh0",
@@ -7783,7 +7784,8 @@ const NAMES = {
             "comments": "1,036",
             "shares": "226",
             "date": OPEN_MD,
-            "imgs": [],
+            "imgs": ["images/anhoon_ig8.jpg"],
+            "ratio": 1.3329,
             "liked": true
           },
           {
@@ -7796,6 +7798,7 @@ const NAMES = {
             "imgs": [
               "images/anhoon_ig4.jpg"
             ],
+            "dotCount": 3,
             "liked": true,
             "ratio": 0.5676
           }
@@ -11687,7 +11690,7 @@ function igPaint(){
       if ((p.imgs && p.imgs.length) || p.caption){
         const pimgs = (p.imgs && p.imgs.length) ? p.imgs : [''];
         const car = el('div','ig-car'); pimgs.forEach(u => { const c = el('div'); c.style.aspectRatio = '1 / ' + (p.ratio || 1); if (u) c.style.backgroundImage = `url("${u}")`; car.appendChild(c); }); d.appendChild(car);
-        const dots = el('div','ig-dots'); pimgs.forEach(() => dots.appendChild(el('i'))); d.appendChild(dots);
+        const dots = el('div','ig-dots'); for (let q = 0; q < (p.dotCount || pimgs.length); q++) dots.appendChild(el('i')); d.appendChild(dots);   // dotCount: 실제 사진은 1장이어도 점은 N개로 표시
         const setDot = () => { const k = Math.round(car.scrollLeft / (car.clientWidth || 1)); [...dots.children].forEach((x, j) => { x.className = j === k ? 'on' : (Math.abs(j - k) > 2 ? 'sm' : ''); }); };
         car.addEventListener('scroll', setDot); setDot();
         const ac = el('div','ig-pact');
