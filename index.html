@@ -7540,6 +7540,7 @@ const NAMES = {
   /* 안가훤 (러브시그널3 PD) */ '안가훤': {
     "battery": 58,
     "wallpaper": "url(images/anhoon_wall.jpg) center/cover, #000",
+    "appSkin": {"tetris": {"label": "SETLOG", "bg": "#3a3f8f", "svg": "<circle cx=\"30\" cy=\"30\" r=\"19\" fill=\"#ffd84d\"/><circle cx=\"23\" cy=\"26\" r=\"2.8\" fill=\"#3a2a00\"/><circle cx=\"37\" cy=\"26\" r=\"2.8\" fill=\"#3a2a00\"/><path d=\"M20 35c3 6 17 6 20 0\" fill=\"none\" stroke=\"#3a2a00\" stroke-width=\"3\" stroke-linecap=\"round\"/>"}},
     "camera": {"view":"images/anhoon_p1.jpg","thumb":"images/anhoon_p2.jpg"},
     "text": "",
     "speedDial": {
@@ -9170,7 +9171,83 @@ const NAMES = {
             "at": "11/27 18:07"
           }
         ]
-      }
+      },
+      {
+          "name": "선유민",
+          "msgs": [
+            {
+              "from": "them",
+              "text": "유명인 요새 바쁘냐? 오랜만이다",
+              "at": "12/05 10:49",
+              "unread": true
+            }
+          ]
+        },
+        {
+          "name": "지율이",
+          "msgs": [
+            {
+              "from": "them",
+              "text": "삼촌 티비 나오는 거 봤어요!",
+              "at": "12/04 16:19"
+            },
+            {
+              "from": "me",
+              "text": "응 지율아 고마워 삼촌 어땠어",
+              "at": "12/04 16:20"
+            },
+            {
+              "from": "them",
+              "text": "삼촌이 잘생긴 오빠랑 손잡았어요",
+              "at": "12/04 16:21"
+            },
+            {
+              "from": "me",
+              "text": "지율아 삼촌은 삼촌이고 하진이는 오빠야?",
+              "at": "12/04 16:22"
+            },
+            {
+              "from": "me",
+              "text": "ㅠㅠ",
+              "at": "12/04 16:22"
+            },
+            {
+              "from": "me",
+              "text": "고마워~ 삼촌 그 오빠랑 놀러 가볼게",
+              "at": "12/04 16:23"
+            },
+            {
+              "from": "them",
+              "text": "삼촌 화이팅!!",
+              "at": "12/04 16:24"
+            }
+          ]
+        },
+        {
+          "name": "금사카드",
+          "msgs": [
+            {
+              "from": "them",
+              "text": "[WEB발신][카드 승인] TNN 구독 12,400원 자동결제",
+              "at": "11/24 00:03"
+            },
+            {
+              "from": "them",
+              "text": "[WEB발신][카드 승인] 달 베이커리 49,800원 자동결제",
+              "at": "11/26 13:16"
+            }
+          ]
+        },
+        {
+          "name": "저장되지 않은 번호",
+          "msgs": [
+            {
+              "from": "them",
+              "text": "[WEB발신](광고) [캡슐 커피] 단 7일! 전 캡슐 커피 특별 할인 - 쌀쌀한 11월을 좋아하는 커피 캡슐과 함께 따뜻하게 보내 보세요 무료 수신 거부: 123-1234",
+              "at": "11/24 17:30"
+            }
+          ]
+        }
     ],
     "kakao": {
       "me": {
@@ -11770,7 +11847,19 @@ function buildHome(){
   tickHome(new Date());
 }
 
+function applyAppSkin(cfg){        // cfg.appSkin: { 앱id: { label:'새 이름', bg:'배경 CSS', svg:'<60x60 svg 내용>' } } → 이 이름에서만 앱 이름·아이콘 교체
+  HOME_GRID.forEach(([id, label]) => {
+    const b = document.querySelector(`#hgrid .appic[data-app="${id}"]`); if (!b) return;
+    const sk = (cfg.appSkin || {})[id], art = ICON_ART[id];
+    if (!sk && !(b.dataset.skin)) return;
+    const lab = b.parentNode.querySelector('.hl');
+    if (sk){ b.dataset.skin = '1'; b.style.background = sk.bg || art.bg; b.innerHTML = `<svg viewBox="0 0 60 60">${sk.svg || art.svg}</svg>`; if (lab) lab.textContent = sk.label || label; }
+    else { b.dataset.skin = ''; b.style.background = art.bg; b.innerHTML = `<svg viewBox="0 0 60 60">${art.svg}</svg>`; if (lab) lab.textContent = label; }
+  });
+}
+
 function renderHomeWidgets(cfg){
+  applyAppSkin(cfg);
   const a = cfg.apps || {};
   const todos = (a.todos || []).filter(Boolean);
   $('wgEv').textContent = todos.length ? todos.slice(0, 2).join('\n') : '오늘 할 일 없음';
