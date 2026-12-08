@@ -8996,7 +8996,8 @@ const NAMES = {
           {
             "from": "them",
             "text": "추워 보여서 그런데 올라올래요?",
-            "at": "11/26 21:32"
+            "at": "11/26 21:32",
+            "stamp": true
           },
           {
             "from": "me",
@@ -11227,7 +11228,7 @@ function loadThreads(cfg){
   threads = (cfg.messages || []).map(t => ({
     name: t.name,
     replies: t.replies || [], fallback: t.fallback, first: t.first, callRule: t.callRule, seq: t.seq, late: t.late, afterCallOnly: !!t.afterCallOnly, byTime: t.byTime, gated: !!t.gated,
-    msgs: t.msgs.map(m => ({ from: m.from, text: m.text, ts: parseAt(m.at), read: !m.unread }))
+    msgs: t.msgs.map(m => ({ from: m.from, text: m.text, ts: parseAt(m.at), read: !m.unread, stamp: !!m.stamp }))
   }));
   openIdx = -1; pending = 0;
   updateBadge();
@@ -11287,7 +11288,7 @@ function renderThread(){
   body.innerHTML = '';
   let prev = null;
   t.msgs.forEach(m => {
-    if (!prev || m.ts - prev > 3600000 || prev.toDateString() !== m.ts.toDateString()) body.appendChild(el('div','t-time',headText(m.ts)));  // 날짜가 바뀌거나 1시간 이상 간격이면 날짜·시간 표시
+    if (!prev || m.stamp || m.ts - prev > 3600000 || prev.toDateString() !== m.ts.toDateString()) body.appendChild(el('div','t-time',headText(m.ts)));  // 날짜가 바뀌거나 1시간 이상 간격이면 날짜·시간 표시
     body.appendChild(el('div','b ' + (m.from === 'me' ? 'me' : 'them'), m.text));
     prev = m.ts;
   });
