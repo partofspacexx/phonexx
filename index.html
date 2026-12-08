@@ -831,7 +831,7 @@ button.sw{cursor:pointer}
 .ig-car{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .ig-car::-webkit-scrollbar{display:none}
 .ig-car div{flex:none;width:100%;aspect-ratio:1;scroll-snap-align:center;background:#f2f2f4 center/contain no-repeat}
-.ig-tile.full{background-size:contain!important;background-color:#f2f2f4}
+.ig-tile.full{background-size:cover!important}
 .ig-dots{display:flex;justify-content:center;align-items:center;gap:6px;padding:12px 0 2px}
 .ig-dots i{width:7px;height:7px;border-radius:50%;background:#dbdbdb;transition:all .15s}
 .ig-dots i.on{background:#4f5bd5;width:8px;height:8px}
@@ -7735,12 +7735,13 @@ const NAMES = {
           "posts": 1,
           "followers": "137K",
           "following": "1,349",
-          "story": "images/anhoon_ig5.jpg"
+          "story": "images/anhoon_ig5.jpg",
+          "img": "images/anhoon_me.jpg"
         },
         "stories": [
           {
             "user": "100HJ1N",
-            "thumb": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22120%22%20height%3D%22120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%23d9d9de%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2246%22%20r%3D%2220%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M22%20112c3-26%2020-38%2038-38s35%2012%2038%2038z%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E",
+            "thumb": "images/anhoon_hj.jpg",
             "img": "images/anhoon_ig6.jpg"
           },
           {
@@ -7814,15 +7815,15 @@ const NAMES = {
           }
         ],
         "explore": [
-          "https://www.instagram.com/p/DesrNaVD9Xt/?cnvx=anBpaW5qMDkzcTMy",
-          "https://www.instagram.com/p/DdghryQGmJG/?jplx=MXhsYzhzYmM2Mjg2bg==",
-          "https://www.instagram.com/p/DQ58OuGk0Sh/?dmpr=Y3ZiaGM2c2FhMXRo",
-          "https://www.instagram.com/p/DXgeikckeU0/?lqvp=MXMzcXphYWZ0Z25pZg==",
-          "https://www.instagram.com/p/DJnuNeozz-j/?hvrq=MXNtdDB6OWphYzJkNA==",
-          "https://www.instagram.com/p/De3skfymlZs/?bqrl=ZG04eWkyMDhqNGdi",
-          "https://www.instagram.com/p/De3skfymlZs/?avpt=ZG04eWkyMDhqNGdi",
-          "https://www.instagram.com/p/DOlL6r9An3f/?evlk=eGlkMHo5bWV6N2Jp",
-          "https://www.instagram.com/reel/DEvxyAfSmAA/?jplx=b2w0NXF0OHIxZG9n"
+          {"url":"https://www.instagram.com/p/DesrNaVD9Xt/?cnvx=anBpaW5qMDkzcTMy","img":"images/ex1.jpg"},
+          {"url":"https://www.instagram.com/p/DdghryQGmJG/?jplx=MXhsYzhzYmM2Mjg2bg==","img":"images/ex2.jpg"},
+          {"url":"https://www.instagram.com/p/DQ58OuGk0Sh/?dmpr=Y3ZiaGM2c2FhMXRo","img":"images/ex3.jpg"},
+          {"url":"https://www.instagram.com/p/DXgeikckeU0/?lqvp=MXMzcXphYWZ0Z25pZg==","img":"images/ex4.jpg"},
+          {"url":"https://www.instagram.com/p/DJnuNeozz-j/?hvrq=MXNtdDB6OWphYzJkNA==","img":"images/ex5.jpg"},
+          {"url":"https://www.instagram.com/p/De3skfymlZs/?bqrl=ZG04eWkyMDhqNGdi","img":"images/ex6.jpg"},
+          "",
+          {"url":"https://www.instagram.com/p/DOlL6r9An3f/?evlk=eGlkMHo5bWV6N2Jp","img":"images/ex8.jpg"},
+          {"url":"https://www.instagram.com/reel/DEvxyAfSmAA/?jplx=b2w0NXF0OHIxZG9n","img":"images/ex9.jpg"}
         ],
         "dms": [
           {
@@ -11681,7 +11682,7 @@ function igPaint(){
     feed.forEach(p => {
       const d = el('div','ig-post');
       const stu = (a.stories || []).find(z => z.user === p.user) || {};
-      const ph = el('div','ig-ph'); ph.appendChild(igAv(p.avatar || stu.thumb, 32, '')); ph.appendChild(el('b','',p.user)); d.appendChild(ph);
+      const ph = el('div','ig-ph'); ph.appendChild(igAv(p.avatar || stu.thumb || (p.user === me.user ? me.img : ''), 32, '')); ph.appendChild(el('b','',p.user)); d.appendChild(ph);
       if ((p.imgs && p.imgs.length) || p.caption){
         const pimgs = (p.imgs && p.imgs.length) ? p.imgs : [''];
         const car = el('div','ig-car'); pimgs.forEach(u => { const c = el('div'); c.style.aspectRatio = '1 / ' + (p.ratio || 1); if (u) c.style.backgroundImage = `url("${u}")`; car.appendChild(c); }); d.appendChild(car);
@@ -11716,7 +11717,7 @@ function igPaint(){
       const t = el('button','ig-tile t' + (i % 3 + 1)); t.type = 'button';
       if (im) t.style.backgroundImage = `url("${String(im).replace(/"/g,'%22')}")`;
       if (/\/reel\//.test(u)) t.insertAdjacentHTML('beforeend', IGI.play);
-      t.addEventListener('click', () => { ig.ov = { type: 'post', url: u }; igPaint(); });
+      if (u) t.addEventListener('click', () => { ig.ov = { type: 'post', url: u }; igPaint(); });
       g.appendChild(t);
     });
     s.appendChild(g);
