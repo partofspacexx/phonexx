@@ -747,7 +747,8 @@ button.sw{cursor:pointer}
 .sl-pips i.past{background:#b45bd0}
 .sl-stack{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px;touch-action:pan-y;user-select:none}
 .sl-card{flex:1;min-height:0;border-radius:18px;position:relative;overflow:hidden;background-size:cover;background-position:center}
-.sl-card::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.18),rgba(0,0,0,.28))}
+.sl-card::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(rgba(0,0,0,.18),rgba(0,0,0,.3))}
+.sl-card video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none}
 .sl-who{position:absolute;left:10px;top:10px;display:flex;align-items:center;gap:7px;background:rgba(0,0,0,.28);border-radius:16px;padding:3px 10px 3px 3px;font-size:13px;font-weight:600;z-index:2}
 .sl-av{width:24px;height:24px;border-radius:50%;background:#d946ef center/cover no-repeat;display:block;flex:none;border:1.5px solid #fff}
 .sl-mid{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;z-index:2;padding:0 40px;text-shadow:0 1px 6px rgba(0,0,0,.45)}
@@ -7779,120 +7780,129 @@ const NAMES = {
           "img": "images/anhoon_kk_hj.jpg"
         },
         "posts": [
-          {
-            "time": "00:00",
-            "me": {
-              "text": "잠이 안 오네"
-            },
-            "partner": {
-              "text": "자야 되는데 ㅠ"
-            }
+        {
+          "time": "00:00",
+          "me": {
+            "video": "images/anhoon_sl1.mp4",
+            "img": "images/anhoon_sl1.jpg",
+            "text": "편집",
+            "comment": "아직 해요?ㅠㅠ"
           },
-          {
-            "time": "02:00",
-            "me": {
-              "text": "아직도 편집 중"
-            },
-            "partner": {
-              "text": "형 아직 안 자요?"
-            }
-          },
-          {
-            "time": "04:00",
-            "me": {
-              "text": "새벽 공기"
-            },
-            "partner": {
-              "text": "깼다…"
-            }
-          },
-          {
-            "time": "06:00",
-            "me": {
-              "text": "일어났다 (아님)"
-            },
-            "partner": {
-              "text": "굿모닝!"
-            }
-          },
-          {
-            "time": "08:00",
-            "me": {
-              "text": "출근길",
-              "comment": "형 일찍 일어났네요?"
-            },
-            "partner": {
-              "text": "아침 먹는 중",
-              "comment": "밥은 먹고 다녀"
-            }
-          },
-          {
-            "time": "10:00",
-            "me": {
-              "text": "회의 3개째"
-            },
-            "partner": {
-              "text": "촬영 대기 중"
-            }
-          },
-          {
-            "time": "12:00",
-            "me": {
-              "text": "점심 뭐 먹지"
-            },
-            "partner": {
-              "text": "붕어빵 발견!!",
-              "comment": "나도 먹고 싶다"
-            }
-          },
-          {
-            "time": "14:00",
-            "me": {
-              "text": "커피 수혈 중"
-            },
-            "partner": {
-              "text": "졸려요"
-            }
-          },
-          {
-            "time": "16:00",
-            "me": {
-              "text": "방송 반응 보는 중"
-            },
-            "partner": {
-              "text": "형 방송 봤어요"
-            }
-          },
-          {
-            "time": "18:00",
-            "me": {
-              "text": "퇴근 각",
-              "comment": "하진이 퇴근 축하"
-            },
-            "partner": {
-              "text": "퇴근!!!"
-            }
-          },
-          {
-            "time": "20:00",
-            "me": {
-              "text": "집 가는 길"
-            },
-            "partner": {
-              "text": "저녁 뭐 먹지"
-            }
-          },
-          {
-            "time": "22:00",
-            "me": {
-              "text": "오늘도 수고했다",
-              "comment": "내일 봐요"
-            },
-            "partner": {
-              "text": "잘 자요 형"
-            }
+          "partner": {
+            "video": "images/anhoon_sl2.mp4",
+            "img": "images/anhoon_sl2.jpg",
+            "text": "잘 준비",
+            "comment": "잘 자 좋은 꿈 꿔"
           }
-        ]
+        },
+        {
+          "time": "02:00",
+          "me": {
+            "video": "images/anhoon_sl3.mp4",
+            "img": "images/anhoon_sl3.jpg",
+            "text": "아직도"
+          },
+          "partner": {}
+        },
+        {
+          "time": "04:00",
+          "me": {
+            "video": "images/anhoon_sl4.mp4",
+            "img": "images/anhoon_sl4.jpg",
+            "text": "퇴근한다"
+          },
+          "partner": {}
+        },
+        {
+          "time": "07:00",
+          "me": {
+            "text": "기상",
+            "comment": "벌써 일어났어요?"
+          },
+          "partner": {
+            "video": "images/anhoon_sl5.mp4",
+            "img": "images/anhoon_sl5.jpg",
+            "text": "좋은 아침 😚",
+            "comment": "잘 잤어?"
+          }
+        },
+        {
+          "time": "08:00",
+          "me": {
+            "text": "출근 중",
+            "comment": "오늘도 파이팅!!"
+          },
+          "partner": {
+            "video": "images/anhoon_sl6.mp4",
+            "img": "images/anhoon_sl6.jpg",
+            "text": "아침 먹어요",
+            "comment": "꼭 챙겨 먹어"
+          }
+        },
+        {
+          "time": "10:00",
+          "me": {
+            "text": "회의 3개째"
+          },
+          "partner": {
+            "text": "촬영 대기 중"
+          }
+        },
+        {
+          "time": "12:00",
+          "me": {
+            "text": "점심 뭐 먹지"
+          },
+          "partner": {
+            "text": "붕어빵 발견!!"
+          }
+        },
+        {
+          "time": "14:00",
+          "me": {
+            "text": "커피 수혈 중"
+          },
+          "partner": {
+            "text": "졸려요"
+          }
+        },
+        {
+          "time": "16:00",
+          "me": {
+            "text": "방송 반응 보는 중"
+          },
+          "partner": {
+            "text": "형 방송 봤어요"
+          }
+        },
+        {
+          "time": "18:00",
+          "me": {
+            "text": "퇴근 각"
+          },
+          "partner": {
+            "text": "퇴근!!!"
+          }
+        },
+        {
+          "time": "20:00",
+          "me": {
+            "text": "집 가는 길"
+          },
+          "partner": {
+            "text": "저녁 뭐 먹지"
+          }
+        },
+        {
+          "time": "22:00",
+          "me": {
+            "text": "오늘도 수고했다"
+          },
+          "partner": {
+            "text": "잘 자요 형"
+          }
+        }
+      ]
       },
       "instagram": {
         "me": {
@@ -13059,6 +13069,7 @@ function renderSetlog(box){
       const card = el('div','sl-card'), u = who === 'me' ? P.me : P.hj, o = who === 'me' ? P.hj : P.me;
       const g = GR[(k + r * 5) % GR.length];
       card.style.backgroundImage = c.img ? `url("${String(c.img).replace(/"/g,'%22')}")` : `linear-gradient(160deg,${g[0]},${g[1]})`;
+      if (c.video){ const v = document.createElement('video'); v.src = c.video; v.muted = true; v.loop = true; v.autoplay = true; v.playsInline = true; v.setAttribute('playsinline',''); v.setAttribute('muted',''); if (c.img) v.poster = c.img; card.appendChild(v); v.play && v.play().catch(() => {}); }
       const wh = el('div','sl-who'); wh.appendChild(av(u.img)); wh.appendChild(el('span','',u.name || '')); card.appendChild(wh);
       const mid = el('div','sl-mid'); mid.appendChild(el('b','',p.time || '')); if (c.text) mid.appendChild(el('span','',c.text)); card.appendChild(mid);
       const sd = el('div','sl-side');
